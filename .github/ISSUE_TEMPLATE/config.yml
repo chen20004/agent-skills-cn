@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/chen20004/agent-skills-cn/discussions
+    about: Ask how to use a skill or propose a workflow.
+  - name: Project landing page
+    url: https://chen20004.github.io/agent-skills-cn/
+    about: Overview, install commands and links.

@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 52 AI agent skills for Chinese-speaking users,
+A collection of 53 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -77,3 +77,4 @@ See the [Chinese README](README.md) for the full skill index,
 | [Voiceover Video Storyboard](skills/voiceover_storyboard/SKILL.md) | Turn a narration script into a shot by shot storyboard with motion direction and timed subtitles, ready to render in an editor. |
 | [Web Scraping with Scrapling](skills/web_scraping_scrapling/SKILL.md) | Collect structured public web data for price checks, market research and trend tracking, using Muse tools first and Scrapling only as a reviewed script. |
 | [Xiaohongshu Operations](skills/xiaohongshu_ops/SKILL.md) | Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice. |
+| [Open World Graphics Tuning](skills/open_world_graphics_tuning/SKILL.md) | Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route. |

@@ -6,7 +6,8 @@ Checks, for each directory under skills/:
   * skill.yaml carries name/title/description/category, name matches the directory
   * SKILL.md starts with a heading
   * no credential-looking assignments are committed
-  * every skill is listed in README.md
+  * every skill is listed in README.md and README.en.md
+  * catalog.json entries match skill.yaml title/description/category
 Exits non-zero and prints every problem found.
 """
 import re
@@ -31,6 +32,8 @@ def validate(root=ROOT):
     problems = []
     skills_dir = root / "skills"
     readme = (root / "README.md").read_text(encoding="utf-8") if (root / "README.md").exists() else ""
+    readme_en = (root / "README.en.md").read_text(encoding="utf-8") if (root / "README.en.md").exists() else ""
+    metas = {}
     dirs = sorted(p for p in skills_dir.iterdir() if p.is_dir()) if skills_dir.exists() else []
     if not dirs:
         problems.append("skills/ contains no skill directories")
@@ -42,6 +45,7 @@ def validate(root=ROOT):
         if not (md.exists() and y.exists()):
             continue
         meta = parse_meta(y.read_text(encoding="utf-8"))
+        metas[d.name] = meta
         for key in FIELDS:
             if not meta.get(key):
                 problems.append(f"{d.name}: skill.yaml missing {key}")
@@ -54,13 +58,23 @@ def validate(root=ROOT):
             problems.append(f"{d.name}: SKILL.md contains a credential-looking assignment")
         if f"skills/{d.name}/SKILL.md" not in readme:
             problems.append(f"{d.name}: not listed in README.md")
+        if readme_en and f"skills/{d.name}/SKILL.md" not in readme_en:
+            problems.append(f"{d.name}: not listed in README.en.md")
+        if meta.get("description") and len(meta["description"]) < 40:
+            problems.append(f"{d.name}: description too short to route on")
     catalog = root / "catalog.json"
     if catalog.exists():
         import json
         try:
-            names = {s["name"] for s in json.loads(catalog.read_text(encoding="utf-8"))["skills"]}
+            entries = json.loads(catalog.read_text(encoding="utf-8"))["skills"]
+            names = {s["name"] for s in entries}
             if names != {d.name for d in dirs}:
                 problems.append("catalog.json skill list does not match skills/ directories")
+            for entry in entries:
+                meta = metas.get(entry["name"], {})
+                for key in ("title", "description", "category"):
+                    if meta.get(key) and entry.get(key) != meta[key]:
+                        problems.append(f"{entry['name']}: catalog {key} does not match skill.yaml")
         except Exception as exc:  # noqa: BLE001
             problems.append(f"catalog.json is unreadable: {exc}")
     return problems

@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 52,
+  "skill_count": 53,
   "skills": [
     {
       "name": "ashare_research",
@@ -191,6 +191,13 @@
       "description": "Distill a real person's thinking from their public works into five layers, then use that lens to analyze a decision or explain a topic.",
       "category": "Work and knowledge",
       "path": "skills/nuwa_thinking_distill"
+    },
+    {
+      "name": "open_world_graphics_tuning",
+      "title": "Open World Graphics Tuning",
+      "description": "Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route.",
+      "category": "Work and knowledge",
+      "path": "skills/open_world_graphics_tuning"
     },
     {
       "name": "pc_build_config",
