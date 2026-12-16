@@ -1,0 +1,4 @@
+name: "pc_thermal_tuning"
+title: "PC Thermal Tuning"
+description: "Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load."
+category: "Work and knowledge"

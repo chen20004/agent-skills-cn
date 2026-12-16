@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 55 AI agent skills for Chinese-speaking users,
+A collection of 56 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -80,3 +80,4 @@ See the [Chinese README](README.md) for the full skill index,
 | [Open World Graphics Tuning](skills/open_world_graphics_tuning/SKILL.md) | Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route. |
 | [Game Save Backup and Migration](skills/game_save_backup/SKILL.md) | Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game. |
 | [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
+| [PC Thermal Tuning](skills/pc_thermal_tuning/SKILL.md) | Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load. |

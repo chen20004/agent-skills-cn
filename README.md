@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 55 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 56 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -128,3 +128,4 @@ flowchart LR
 
 本仓库的原创内容以 [MIT License](LICENSE) 发布。被引用的上游项目及其商标、方法与素材归各自作者所有，见 [ATTRIBUTION.md](ATTRIBUTION.md)。
 | [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
+| [PC Thermal Tuning](skills/pc_thermal_tuning/SKILL.md) | Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load. |

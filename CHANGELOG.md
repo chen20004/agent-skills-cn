@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `pc_thermal_tuning`（PC Thermal Tuning，共 56 个技能）。
+
 - 新增技能 `key_binding_design`（Key Binding Design，共 55 个技能）。
 
 - 新增技能 `key_binding_design`（Key Binding Design，共 55 个技能）。
