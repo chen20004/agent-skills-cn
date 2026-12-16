@@ -1,5 +1,4 @@
 import sys
-import argparse
 import tempfile
 import unittest
 from argparse import Namespace
@@ -32,16 +31,16 @@ class SkillctlTest(unittest.TestCase):
 
 class UpdateTest(unittest.TestCase):
     def test_update_requires_existing_install(self):
+        skills = skillctl.load_catalog()
         with tempfile.TemporaryDirectory() as tmp:
-            args = argparse.Namespace(name="pc_build_config", to=tmp, force=False)
-            self.assertEqual(cmd_update(SKILLS, args), 1)
-            self.assertEqual(cmd_install(SKILLS, args), 0)
+            args = Namespace(name="pc_build_config", to=tmp, force=False)
+            self.assertEqual(skillctl.cmd_update(skills, args), 1)
+            self.assertEqual(skillctl.cmd_install(skills, args), 0)
             marker = Path(tmp) / "pc_build_config" / "stale.txt"
             marker.write_text("old")
-            self.assertEqual(cmd_update(SKILLS, args), 0)
+            self.assertEqual(skillctl.cmd_update(skills, args), 0)
             self.assertFalse(marker.exists())
             self.assertTrue((Path(tmp) / "pc_build_config" / "SKILL.md").exists())
-
 
 if __name__ == "__main__":
     unittest.main()
