@@ -84,10 +84,21 @@ def cmd_update(skills, args, root=ROOT):
     return 0
 
 
+def cmd_categories(skills, _args):
+    counts = {}
+    for s in skills:
+        counts[s["category"]] = counts.get(s["category"], 0) + 1
+    for category in sorted(counts):
+        print(f"{category:<40} {counts[category]}")
+    print(f"\n{len(counts)} categories, {len(skills)} skills")
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("list")
+    sub.add_parser("categories")
     sp = sub.add_parser("search"); sp.add_argument("query")
     sp = sub.add_parser("show"); sp.add_argument("name")
     sp = sub.add_parser("install"); sp.add_argument("name")
@@ -97,7 +108,7 @@ def main(argv=None):
     sp.add_argument("--to", required=True, help="target skills directory")
     args = p.parse_args(argv)
     skills = load_catalog()
-    handler = {"list": cmd_list, "search": cmd_search, "show": cmd_show, "install": cmd_install, "update": cmd_update}[args.cmd]
+    handler = {"list": cmd_list, "categories": cmd_categories, "search": cmd_search, "show": cmd_show, "install": cmd_install, "update": cmd_update}[args.cmd]
     return handler(skills, args)
 
 

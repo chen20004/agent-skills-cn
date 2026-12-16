@@ -101,3 +101,7 @@
 ## Websites
 
 - [Atomic Habits by James Clear](https://jamesclear.com/atomic-habits) for 核对四定律和身份转变方法的原始表述。引用方法时以原书为准，不凭记忆发挥。
+
+## Summary (English)
+
+Builds habits with the Four Laws of Behavior Change and works through difficult emotions with structured CBT thought records, as self-help only, never as diagnosis or therapy.

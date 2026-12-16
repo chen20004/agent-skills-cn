@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `game_save_backup`（54 个技能）；三个中文优先技能补英文摘要；`skillctl` 新增 `categories` 命令；新增 examples 索引与 docs/troubleshooting.md。
+
 - 新增技能 `open_world_graphics_tuning`（开放世界游戏画质调校，53 个技能）；校验器新增 README.en 索引、描述长度与 catalog/skill.yaml 一致性检查；新增 SUPPORT.md 与 issue 模板配置。
 
 - `skillctl` 新增 `update` 命令（刷新已安装技能，未安装时拒绝并提示先 install），补测试；新增两个 worked example（video_script_hooks、monthly_money_review）；README 增加 last-commit 与 release 徽章。

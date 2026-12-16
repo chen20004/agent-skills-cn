@@ -157,3 +157,7 @@
 ## Websites
 
 - [84 天完整复盘 AI 自媒体从 0 到 1.5 万粉丝](https://mp.weixin.qq.com/s/eOaX2N2ACRpxzy-KXTwKZA) for 读完四步方法论的推导过程和增长曲线再决定是否采用本技能。链接来自原仓库 README，未在浏览器里打开验证。
+
+## Summary (English)
+
+Launches a personal IP account from zero with a seven-stage interview that pins down a unique niche, one platform, reference accounts, a first milestone and a commitment mechanism, then saves it as a launch profile.

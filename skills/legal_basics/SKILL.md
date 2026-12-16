@@ -103,3 +103,7 @@
 - [中国裁判文书网](https://wenshu.court.gov.cn/) for 检索公开裁判文书作参考。检索时说明类案只供参考，不预测本案结果。
 
 - [中国执行信息公开网](http://zxgk.court.gov.cn/) for 查询被执行人和失信被执行人信息。查询结果只作参考，不作信用结论。
+
+## Summary (English)
+
+Sorts everyday legal questions into structured facts, checks contract clauses against a checklist, and lays out rights-protection steps as general education, never as specific legal advice. The full workflow is Chinese-first because it references Chinese statutes and procedures.
