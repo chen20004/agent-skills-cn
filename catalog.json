@@ -1,8 +1,15 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 56,
+  "skill_count": 57,
   "skills": [
+    {
+      "name": "ai_subscription_audit",
+      "title": "AI Subscription Audit",
+      "description": "Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates.",
+      "category": "Work and knowledge",
+      "path": "skills/ai_subscription_audit"
+    },
     {
       "name": "ashare_research",
       "title": "A-Share Research",

@@ -1,0 +1,4 @@
+name: "ai_subscription_audit"
+title: "AI Subscription Audit"
+description: "Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates."
+category: "Work and knowledge"
