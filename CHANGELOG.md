@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增 `AGENTS.md`（供 Codex 等编码 Agent 阅读的仓库维护规范）、`CITATION.cff` 与 `Makefile`；README 增加结构图与兼容性表，英文 README 补全技能索引。
+
 - 新增技能 `game_mod_troubleshooting`：从日志与配置文件排查 mod 游戏崩溃、着色器卡顿与按键冲突，改前备份、逐项验证。技能总数 52。
 
 - 新增 `tools/skillctl.py`：列出、搜索、查看与安装技能。

@@ -98,6 +98,24 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Web Scraping with Scrapling](skills/web_scraping_scrapling/SKILL.md) | Collect structured public web data for price checks, market research and trend tracking, using Muse tools first and Scrapling only as a reviewed script. |
 | [Xiaohongshu Operations](skills/xiaohongshu_ops/SKILL.md) | Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice. |
 
+## 结构与兼容性
+
+```mermaid
+flowchart LR
+    A[skills/*/SKILL.md<br/>工作流] --> C[catalog.json<br/>机器可读索引]
+    B[skills/*/skill.yaml<br/>索引卡] --> C
+    C --> D[tools/skillctl.py<br/>浏览 / 搜索 / 安装]
+    A --> E[tools/validate_skills.py<br/>结构校验 + CI]
+    B --> E
+```
+
+| 环境 | 用法 |
+|---|---|
+| Muse | 把技能目录放入自定义技能目录，`skill.yaml` 供索引加载 |
+| Codex | 仓库根目录的 `AGENTS.md` 给出维护规范；技能正文可直接作为任务说明引用 |
+| Claude Code | 把 `SKILL.md` 放入技能目录，平台专有工具步骤按等价工具替换 |
+| 其他 Agent 框架 | 读取 `catalog.json` 路由到技能，再执行 `SKILL.md` 工作流 |
+
 ## 维护方式
 
 - 每个技能改动都应通过 `tools/validate_skills.py` 校验，CI 会在每次 push / PR 时自动运行校验与单元测试。

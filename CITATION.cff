@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these skills in your work, please cite this repository."
+title: "Agent Skills CN"
+type: software
+authors:
+  - alias: chen20004
+repository-code: "https://github.com/chen20004/agent-skills-cn"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-16
+keywords:
+  - agent-skills
+  - ai-agents
+  - codex
+  - chinese
