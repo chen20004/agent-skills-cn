@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增两个 worked example（game_mod_troubleshooting、ai_subscription_audit，共 7 个）；README 增加快速演示段。
+
 - 新增技能 `ai_subscription_audit`（AI Subscription Audit，共 57 个技能）。
 
 - 新增技能 `pc_thermal_tuning`（PC Thermal Tuning，共 56 个技能）。

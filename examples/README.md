@@ -8,3 +8,5 @@ skill produces.
 - [Douyin video teardown](douyin-teardown.md)
 - [Video script hooks](video-script-hooks.md)
 - [Monthly money review](monthly-money-review.md)
+- [Game mod troubleshooting](game-mod-troubleshooting.md)
+- [AI subscription audit](ai-subscription-audit.md)

@@ -100,6 +100,24 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Web Scraping with Scrapling](skills/web_scraping_scrapling/SKILL.md) | Collect structured public web data for price checks, market research and trend tracking, using Muse tools first and Scrapling only as a reviewed script. |
 | [Xiaohongshu Operations](skills/xiaohongshu_ops/SKILL.md) | Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice. |
 
+## 快速演示
+
+```bash
+$ python3 tools/skillctl.py categories
+Business                                 1
+Health and fitness                       3
+Travel and local plans                   1
+Work and knowledge                       52
+
+$ python3 tools/skillctl.py search game
+game_mod_troubleshooting   Diagnose modded PC game crashes...
+game_save_backup           Back up, move and restore PC game saves...
+open_world_graphics_tuning Tune an open-world PC game for stable FPS...
+
+$ python3 tools/validate_skills.py
+OK: 57 skills validated
+```
+
 ## 结构与兼容性
 
 ```mermaid
