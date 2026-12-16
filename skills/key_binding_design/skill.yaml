@@ -1,0 +1,4 @@
+name: "key_binding_design"
+title: "Key Binding Design"
+description: "Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery."
+category: "Work and knowledge"

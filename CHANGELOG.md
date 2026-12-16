@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 新增技能 `key_binding_design`（Key Binding Design，共 55 个技能）。
+
+- 新增技能 `key_binding_design`（Key Binding Design，共 55 个技能）。
+
 - 新增技能 `game_save_backup`（54 个技能）；三个中文优先技能补英文摘要；`skillctl` 新增 `categories` 命令；新增 examples 索引与 docs/troubleshooting.md。
 
 - 新增技能 `open_world_graphics_tuning`（开放世界游戏画质调校，53 个技能）；校验器新增 README.en 索引、描述长度与 catalog/skill.yaml 一致性检查；新增 SUPPORT.md 与 issue 模板配置。

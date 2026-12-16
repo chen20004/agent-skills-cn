@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 54,
+  "skill_count": 55,
   "skills": [
     {
       "name": "ashare_research",
@@ -142,6 +142,13 @@
       "description": "Write with a six role workflow that researches, drafts, edits and fact checks in order, in a concrete human voice.",
       "category": "Work and knowledge",
       "path": "skills/human_first_writing"
+    },
+    {
+      "name": "key_binding_design",
+      "title": "Key Binding Design",
+      "description": "Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery.",
+      "category": "Work and knowledge",
+      "path": "skills/key_binding_design"
     },
     {
       "name": "last30days_research",
