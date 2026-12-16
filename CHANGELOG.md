@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `skillctl` 新增 `update` 命令（刷新已安装技能，未安装时拒绝并提示先 install），补测试；新增两个 worked example（video_script_hooks、monthly_money_review）；README 增加 last-commit 与 release 徽章。
+
 - 新增项目落地页 `docs/index.html`（GitHub Pages）、`.editorconfig` 与 `.gitattributes`。
 
 - 新增 `AGENTS.md`（供 Codex 等编码 Agent 阅读的仓库维护规范）、`CITATION.cff` 与 `Makefile`；README 增加结构图与兼容性表，英文 README 补全技能索引。

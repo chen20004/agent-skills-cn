@@ -6,6 +6,7 @@ Examples:
     python3 tools/skillctl.py search video
     python3 tools/skillctl.py show pc_build_config
     python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
+    python3 tools/skillctl.py update pc_build_config --to ~/.agent/skills
 """
 import argparse
 import json
@@ -69,6 +70,20 @@ def cmd_install(skills, args, root=ROOT):
     return 0
 
 
+def cmd_update(skills, args, root=ROOT):
+    s = find(skills, args.name)
+    if not s:
+        print(f"unknown skill: {args.name}", file=sys.stderr); return 1
+    dest = Path(args.to).expanduser() / s["name"]
+    if not dest.exists():
+        print(f"not installed: {dest} (use install first)", file=sys.stderr); return 1
+    src = root / s["path"]
+    shutil.rmtree(dest)
+    shutil.copytree(src, dest)
+    print(f"updated {s['name']} -> {dest}")
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -78,9 +93,11 @@ def main(argv=None):
     sp = sub.add_parser("install"); sp.add_argument("name")
     sp.add_argument("--to", required=True, help="target skills directory")
     sp.add_argument("--force", action="store_true")
+    sp = sub.add_parser("update"); sp.add_argument("name")
+    sp.add_argument("--to", required=True, help="target skills directory")
     args = p.parse_args(argv)
     skills = load_catalog()
-    handler = {"list": cmd_list, "search": cmd_search, "show": cmd_show, "install": cmd_install}[args.cmd]
+    handler = {"list": cmd_list, "search": cmd_search, "show": cmd_show, "install": cmd_install, "update": cmd_update}[args.cmd]
     return handler(skills, args)
 
 
