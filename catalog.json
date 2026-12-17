@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 57,
+  "skill_count": 58,
   "skills": [
     {
       "name": "ai_subscription_audit",
@@ -100,6 +100,13 @@
       "description": "Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups.",
       "category": "Work and knowledge",
       "path": "skills/game_mod_troubleshooting"
+    },
+    {
+      "name": "game_recording_workflow",
+      "title": "Game Recording and Short Clip Workflow",
+      "description": "Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks.",
+      "category": "Work and knowledge",
+      "path": "skills/game_recording_workflow"
     },
     {
       "name": "game_save_backup",

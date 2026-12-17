@@ -1,0 +1,4 @@
+name: "game_recording_workflow"
+title: "Game Recording and Short Clip Workflow"
+description: "Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks."
+category: "Work and knowledge"

@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 57 AI agent skills for Chinese-speaking users,
+A collection of 58 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -38,6 +38,7 @@ See the [Chinese README](README.md) for the full skill index,
 | [Fact Check a Claim](skills/fact_check_bs/SKILL.md) | Check a viral video, article or post claim by claim against sources, give each claim a verdict, and score the whole piece. |
 | [Find Skills](skills/find_skills/SKILL.md) | Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |
+| [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
 | [Grok X Search](skills/grok_x_search/SKILL.md) | Search public posts on X through Grok Build for reactions, quotes and hot discussions, read only, with a Grok subscription. |
 | [Health Data Review](skills/health_data_review/SKILL.md) | Take a daily health snapshot from Apple Health or Health Connect, read it against a baseline, and plan the next week. |
 | [Home Cooking](skills/home_cooking/SKILL.md) | Cook Chinese home dishes from a technique first method, with per serving recipes, kitchen setup, weekly planning and general nutrition knowledge. |
