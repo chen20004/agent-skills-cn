@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 58,
+  "skill_count": 59,
   "skills": [
     {
       "name": "ai_subscription_audit",
@@ -254,6 +254,13 @@
       "description": "Plan personal finances with a five pillar framework for cash flow, net worth, debt, emergency fund and investing, adapted to China, for education only.",
       "category": "Work and knowledge",
       "path": "skills/personal_finance_planning"
+    },
+    {
+      "name": "photo_contest_submission",
+      "title": "Photo Contest Submission",
+      "description": "Find photo contests the photographer can realistically enter, verify eligibility from the original files, fill entry caps and categories, and submit with a read-back of each entry.",
+      "category": "Work and knowledge",
+      "path": "skills/photo_contest_submission"
     },
     {
       "name": "photography_composition",

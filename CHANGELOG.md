@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `photo_contest_submission`（Photo Contest Submission，共 59 个技能）：先从原图 EXIF 核对参赛资格，再在规则内填满名额与类别，提交后逐条回读条目编号与状态。
+
 - 新增技能 `game_recording_workflow`（Game Recording and Short Clip Workflow，共 58 个技能）：按 GPU 选编码器与码率、分轨录音、回放缓冲与竖屏短片裁剪，录前做 60 秒压力测试。
 
 - 新增两个 worked example（game_mod_troubleshooting、ai_subscription_audit，共 7 个）；README 增加快速演示段。

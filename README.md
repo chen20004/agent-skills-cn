@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 58 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 59 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -81,6 +81,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [PC Build Config](skills/pc_build_config/SKILL.md) | Build a complete PC parts list from a budget and purpose, with compatibility checks and prices verified against current sources. |
 | [Personal Brand Launch](skills/personal_brand/SKILL.md) | Launch a personal IP account from zero with a seven stage interview that pins down a unique niche, one platform, reference accounts, a first milestone and a commitment mechanism, then saves it as a launch profile. |
 | [Personal Finance Planning](skills/personal_finance_planning/SKILL.md) | Plan personal finances with a five pillar framework for cash flow, net worth, debt, emergency fund and investing, adapted to China, for education only. |
+| [Photo Contest Submission](skills/photo_contest_submission/SKILL.md) | Find photo contests the photographer can realistically enter, verify eligibility from the original files, fill entry caps and categories, and submit with a read-back of each entry. |
 | [Photography Composition](skills/photography_composition/SKILL.md) | Plan a shot, critique a photo and direct edits with first principles composition, light, lens and curation rules for portrait, travel, street and food photography. |
 | [Price and Holdings Monitoring](skills/price_alert_monitoring/SKILL.md) | Watch a list of holdings and funds with alert rules and morning and evening digests. |
 | [Prompt Engineering](skills/prompt_engineering/SKILL.md) | Write better prompts with few shot examples, step by step reasoning, layered structure, testing and failure handling. |
@@ -108,7 +109,7 @@ $ python3 tools/skillctl.py categories
 Business                                 1
 Health and fitness                       3
 Travel and local plans                   1
-Work and knowledge                       53
+Work and knowledge                       54
 
 $ python3 tools/skillctl.py search game
 game_mod_troubleshooting   Diagnose modded PC game crashes...
@@ -117,7 +118,7 @@ open_world_graphics_tuning Tune an open-world PC game for stable FPS...
 game_recording_workflow    Record PC gameplay without tanking FPS...
 
 $ python3 tools/validate_skills.py
-OK: 58 skills validated
+OK: 59 skills validated
 ```
 
 ## 结构与兼容性

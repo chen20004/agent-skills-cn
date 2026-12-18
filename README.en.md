@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 58 AI agent skills for Chinese-speaking users,
+A collection of 59 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -56,6 +56,7 @@ See the [Chinese README](README.md) for the full skill index,
 | [PC Build Config](skills/pc_build_config/SKILL.md) | Build a complete PC parts list from a budget and purpose, with compatibility checks and prices verified against current sources. |
 | [Personal Brand Launch](skills/personal_brand/SKILL.md) | Launch a personal IP account from zero with a seven stage interview that pins down a unique niche, one platform, reference accounts, a first milestone and a commitment mechanism, then saves it as a launch profile. |
 | [Personal Finance Planning](skills/personal_finance_planning/SKILL.md) | Plan personal finances with a five pillar framework for cash flow, net worth, debt, emergency fund and investing, adapted to China, for education only. |
+| [Photo Contest Submission](skills/photo_contest_submission/SKILL.md) | Find photo contests the photographer can realistically enter, verify eligibility from the original files, fill entry caps and categories, and submit with a read-back of each entry. |
 | [Photography Composition](skills/photography_composition/SKILL.md) | Plan a shot, critique a photo and direct edits with first principles composition, light, lens and curation rules for portrait, travel, street and food photography. |
 | [Price and Holdings Monitoring](skills/price_alert_monitoring/SKILL.md) | Watch a list of holdings and funds with alert rules and morning and evening digests. |
 | [Prompt Engineering](skills/prompt_engineering/SKILL.md) | Write better prompts with few shot examples, step by step reasoning, layered structure, testing and failure handling. |
