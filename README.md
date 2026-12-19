@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 59 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 60 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -60,6 +60,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Debate and Dual Blind Review](skills/debate_dual_review/SKILL.md) | Settle a choice with two blind subagent sides that argue and cross check each other, then decide on verified evidence. |
 | [Digital Human Talking Head Video](skills/digital_human_video/SKILL.md) | Plan a lip synced digital human video from one photo and one script, with a cost gate, segment checks and a packaging spec. |
 | [Douyin Video Teardown](skills/douyin_video_teardown/SKILL.md) | Turn one Douyin video into an 11 field teardown card with a reusable template and five topic variations. |
+| [English Speaking Practice](skills/english_speaking_practice/SKILL.md) | Run leveled English speaking practice for Chinese learners: place the learner on a TOEIC or IELTS band, roleplay real scenes, correct sentence by sentence, and recycle errors until they stick. |
 | [Game Save Backup and Migration](skills/game_save_backup/SKILL.md) | Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |
 | [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
@@ -109,7 +110,7 @@ $ python3 tools/skillctl.py categories
 Business                                 1
 Health and fitness                       3
 Travel and local plans                   1
-Work and knowledge                       54
+Work and knowledge                       55
 
 $ python3 tools/skillctl.py search game
 game_mod_troubleshooting   Diagnose modded PC game crashes...
@@ -118,7 +119,7 @@ open_world_graphics_tuning Tune an open-world PC game for stable FPS...
 game_recording_workflow    Record PC gameplay without tanking FPS...
 
 $ python3 tools/validate_skills.py
-OK: 59 skills validated
+OK: 60 skills validated
 ```
 
 ## 结构与兼容性

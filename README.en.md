@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 59 AI agent skills for Chinese-speaking users,
+A collection of 60 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -35,6 +35,7 @@ See the [Chinese README](README.md) for the full skill index,
 | [Debate and Dual Blind Review](skills/debate_dual_review/SKILL.md) | Settle a choice with two blind subagent sides that argue and cross check each other, then decide on verified evidence. |
 | [Digital Human Talking Head Video](skills/digital_human_video/SKILL.md) | Plan a lip synced digital human video from one photo and one script, with a cost gate, segment checks and a packaging spec. |
 | [Douyin Video Teardown](skills/douyin_video_teardown/SKILL.md) | Turn one Douyin video into an 11 field teardown card with a reusable template and five topic variations. |
+| [English Speaking Practice](skills/english_speaking_practice/SKILL.md) | Run leveled English speaking practice for Chinese learners: place the learner on a TOEIC or IELTS band, roleplay real scenes, correct sentence by sentence, and recycle errors until they stick. |
 | [Fact Check a Claim](skills/fact_check_bs/SKILL.md) | Check a viral video, article or post claim by claim against sources, give each claim a verdict, and score the whole piece. |
 | [Find Skills](skills/find_skills/SKILL.md) | Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |

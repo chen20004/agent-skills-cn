@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 59,
+  "skill_count": 60,
   "skills": [
     {
       "name": "ai_subscription_audit",
@@ -79,6 +79,13 @@
       "description": "Turn one Douyin video into an 11 field teardown card with a reusable template and five topic variations.",
       "category": "Work and knowledge",
       "path": "skills/douyin_video_teardown"
+    },
+    {
+      "name": "english_speaking_practice",
+      "title": "English Speaking Practice",
+      "description": "Run leveled English speaking practice for Chinese learners: place the learner on a TOEIC or IELTS band, roleplay real scenes, correct sentence by sentence, and recycle errors until they stick.",
+      "category": "Work and knowledge",
+      "path": "skills/english_speaking_practice"
     },
     {
       "name": "fact_check_bs",
