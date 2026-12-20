@@ -1,8 +1,15 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 60,
+  "skill_count": 61,
   "skills": [
+    {
+      "name": "account_security_notice_triage",
+      "title": "Account Security Notice Triage",
+      "description": "Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps.",
+      "category": "Work and knowledge",
+      "path": "skills/account_security_notice_triage"
+    },
     {
       "name": "ai_subscription_audit",
       "title": "AI Subscription Audit",

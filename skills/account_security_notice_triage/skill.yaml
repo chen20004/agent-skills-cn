@@ -1,0 +1,4 @@
+name: "account_security_notice_triage"
+title: "Account Security Notice Triage"
+description: "Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps."
+category: "Work and knowledge"

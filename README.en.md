@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 60 AI agent skills for Chinese-speaking users,
+A collection of 61 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -25,6 +25,7 @@ See the [Chinese README](README.md) for the full skill index,
 
 | Skill | Description |
 |---|---|
+| [Account Security Notice Triage](skills/account_security_notice_triage/SKILL.md) | Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps. |
 | [A-Share Research](skills/ashare_research/SKILL.md) | Research a listed A-share company through financials, valuation history, news and screening, for study only. |
 | [Chinese Subtitle Workflow](skills/chinese_subtitle_workflow/SKILL.md) | Produce accurate Chinese subtitles for a short video from its narration script, with timing and proofing checks. |
 | [Concat Video Editing](skills/concat_video_editing/SKILL.md) | Plan and produce short vertical videos with Concat, the free open source video editor, and hand the user a ready edit spec plus a finished clip. |

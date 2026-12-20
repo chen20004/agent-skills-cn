@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 60 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 61 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -50,6 +50,8 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 
 | 技能 | 说明 |
 |---|---|
+| [Account Security Notice Triage](skills/account_security_notice_triage/SKILL.md) | Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps. |
+| [AI Subscription Audit](skills/ai_subscription_audit/SKILL.md) | Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates. |
 | [A-Share Research](skills/ashare_research/SKILL.md) | Research a listed A-share company through financials, valuation history, news and screening, for study only. |
 | [Chinese Subtitle Workflow](skills/chinese_subtitle_workflow/SKILL.md) | Produce accurate Chinese subtitles for a short video from its narration script, with timing and proofing checks. |
 | [Concat Video Editing](skills/concat_video_editing/SKILL.md) | Plan and produce short vertical videos with Concat, the free open source video editor, and hand the user a ready edit spec plus a finished clip. |
@@ -71,6 +73,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Hot Topic Daily Briefing](skills/hot_topic_briefing/SKILL.md) | Run a daily hot topic briefing with event grouping and double scoring, and turn the top events into short video ideas. |
 | [Human First Writing](skills/human_first_writing/SKILL.md) | Write with a six role workflow that researches, drafts, edits and fact checks in order, in a concrete human voice. |
 | [Last 30 Days Research](skills/last30days_research/SKILL.md) | Research any topic across the last 30 days from many social and news sources, scored by real engagement, and synthesized into a cited brief. |
+| [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
 | [Legal Basics](skills/legal_basics/SKILL.md) | Sort out everyday legal questions into structured facts, check contract clauses against a checklist, and lay out rights protection steps as general education, never as specific legal advice. |
 | [Knowledge Style Livestream Selling](skills/livestream_sales_kol/SKILL.md) | Write knowledge style livestream sales copy in the Dong Yuhui method, with a story score, a five step script and a minute by minute stream plan. |
 | [Loop Engineering](skills/loop_engineering/SKILL.md) | Design guardrailed agentic loops from five patterns, with stop conditions, caps and a separate evaluator, built on cron jobs and subagents. |
@@ -80,6 +83,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Nuwa Thinking Distill](skills/nuwa_thinking_distill/SKILL.md) | Distill a real person's thinking from their public works into five layers, then use that lens to analyze a decision or explain a topic. |
 | [Open World Graphics Tuning](skills/open_world_graphics_tuning/SKILL.md) | Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route. |
 | [PC Build Config](skills/pc_build_config/SKILL.md) | Build a complete PC parts list from a budget and purpose, with compatibility checks and prices verified against current sources. |
+| [PC Thermal Tuning](skills/pc_thermal_tuning/SKILL.md) | Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load. |
 | [Personal Brand Launch](skills/personal_brand/SKILL.md) | Launch a personal IP account from zero with a seven stage interview that pins down a unique niche, one platform, reference accounts, a first milestone and a commitment mechanism, then saves it as a launch profile. |
 | [Personal Finance Planning](skills/personal_finance_planning/SKILL.md) | Plan personal finances with a five pillar framework for cash flow, net worth, debt, emergency fund and investing, adapted to China, for education only. |
 | [Photo Contest Submission](skills/photo_contest_submission/SKILL.md) | Find photo contests the photographer can realistically enter, verify eligibility from the original files, fill entry caps and categories, and submit with a read-back of each entry. |
@@ -110,7 +114,7 @@ $ python3 tools/skillctl.py categories
 Business                                 1
 Health and fitness                       3
 Travel and local plans                   1
-Work and knowledge                       55
+Work and knowledge                       56
 
 $ python3 tools/skillctl.py search game
 game_mod_troubleshooting   Diagnose modded PC game crashes...
@@ -119,7 +123,7 @@ open_world_graphics_tuning Tune an open-world PC game for stable FPS...
 game_recording_workflow    Record PC gameplay without tanking FPS...
 
 $ python3 tools/validate_skills.py
-OK: 60 skills validated
+OK: 61 skills validated
 ```
 
 ## 结构与兼容性
@@ -149,6 +153,3 @@ flowchart LR
 ## 许可
 
 本仓库的原创内容以 [MIT License](LICENSE) 发布。被引用的上游项目及其商标、方法与素材归各自作者所有，见 [ATTRIBUTION.md](ATTRIBUTION.md)。
-| [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
-| [PC Thermal Tuning](skills/pc_thermal_tuning/SKILL.md) | Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load. |
-| [AI Subscription Audit](skills/ai_subscription_audit/SKILL.md) | Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates. |
