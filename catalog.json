@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 61,
+  "skill_count": 62,
   "skills": [
     {
       "name": "account_security_notice_triage",
@@ -107,6 +107,13 @@
       "description": "Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse.",
       "category": "Work and knowledge",
       "path": "skills/find_skills"
+    },
+    {
+      "name": "free_api_credit_checkin",
+      "title": "Free API Credit Check-In",
+      "description": "Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order.",
+      "category": "Work and knowledge",
+      "path": "skills/free_api_credit_checkin"
     },
     {
       "name": "game_mod_troubleshooting",
