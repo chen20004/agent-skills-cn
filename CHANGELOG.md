@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `product_poster_delivery_review`，分别检查印刷版和手机预览的规格、品名、价格及素材授权。
+
 - 新增技能 `free_api_credit_checkin`（Free API Credit Check-In，共 62 个技能）：免费 API 额度先证明能在受支持客户端真实花费、再每日签到累积；报告按到期顺序给出今日先花顺序，余额不等于可用价值。
 
 - 新增技能 `account_security_notice_triage`（Account Security Notice Triage，共 61 个技能）：陌生应用授权/登录通知先识别应用、核对近期注册与授权范围，再按证据分级撤销与恢复，不先下“账号被盗”结论。另修复 README 中文版 3 行技能索引落在许可段之后、表格外的问题。

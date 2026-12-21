@@ -11,6 +11,7 @@
 - `home_organization` — https://github.com/zx029w/zhuangxiu-skills
 - `monthly_money_review` — https://github.com/maybe-finance/maybe
 - `python_office_automation` — https://github.com/decentralizeallengineering/xlsxops
+- `product_poster_delivery_review` — https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide
 - `resume_interview` — https://github.com/resumejob/awesome-resume
 - `skill_creator` — https://github.com/anthropics/skills
 - `video_packaging_growth` — https://github.com/Jakeschincariol/youtube-agent-skill

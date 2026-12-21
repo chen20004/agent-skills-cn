@@ -57,6 +57,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Concat Video Editing](skills/concat_video_editing/SKILL.md) | Plan and produce short vertical videos with Concat, the free open source video editor, and hand the user a ready edit spec plus a finished clip. |
 | [Content Distill](skills/content_distill/SKILL.md) | Distill a book, long video, podcast or course into a set of executable skills with verified capability cards, not summaries. |
 | [Cover and Poster Design](skills/cover_poster_design/SKILL.md) | Turn one sentence into an outline, a cover and a batch of matching content pages for an image text post, with style held across the set. |
+| [Product Poster Delivery Review](skills/product_poster_delivery_review/SKILL.md) | Check print and mobile versions of a product poster against the approved copy, export specs, and source image rights before hand-off. |
 | [Dashi PPT](skills/dashi_ppt/SKILL.md) | Build polished presentation decks in 12 visual themes, editable in the browser and exportable as HTML, PDF or real editable PPTX. |
 | [Data Visualization](skills/data_visualization/SKILL.md) | Turn data into the simplest chart that answers the reader question, with one palette, one scale and verified numbers. |
 | [Debate and Dual Blind Review](skills/debate_dual_review/SKILL.md) | Settle a choice with two blind subagent sides that argue and cross check each other, then decide on verified evidence. |
