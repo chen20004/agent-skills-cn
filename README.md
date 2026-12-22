@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 62 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 63 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -66,6 +66,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Game Save Backup and Migration](skills/game_save_backup/SKILL.md) | Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |
 | [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
+| [Game Shader Cache and VRAM Tuning](skills/game_shader_cache_tuning/SKILL.md) | Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM. |
 | [Fact Check a Claim](skills/fact_check_bs/SKILL.md) | Check a viral video, article or post claim by claim against sources, give each claim a verdict, and score the whole piece. |
 | [Find Skills](skills/find_skills/SKILL.md) | Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse. |
 | [Free API Credit Check-In](skills/free_api_credit_checkin/SKILL.md) | Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order. |
@@ -115,7 +116,7 @@ $ python3 tools/skillctl.py categories
 Business                                 1
 Health and fitness                       3
 Travel and local plans                   1
-Work and knowledge                       57
+Work and knowledge                       58
 
 $ python3 tools/skillctl.py search game
 game_mod_troubleshooting   Diagnose modded PC game crashes...
@@ -124,7 +125,7 @@ open_world_graphics_tuning Tune an open-world PC game for stable FPS...
 game_recording_workflow    Record PC gameplay without tanking FPS...
 
 $ python3 tools/validate_skills.py
-OK: 62 skills validated
+OK: 63 skills validated
 ```
 
 ## 结构与兼容性

@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 62 AI agent skills for Chinese-speaking users,
+A collection of 63 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -42,6 +42,7 @@ See the [Chinese README](README.md) for the full skill index,
 | [Free API Credit Check-In](skills/free_api_credit_checkin/SKILL.md) | Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |
 | [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
+| [Game Shader Cache and VRAM Tuning](skills/game_shader_cache_tuning/SKILL.md) | Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM. |
 | [Grok X Search](skills/grok_x_search/SKILL.md) | Search public posts on X through Grok Build for reactions, quotes and hot discussions, read only, with a Grok subscription. |
 | [Health Data Review](skills/health_data_review/SKILL.md) | Take a daily health snapshot from Apple Health or Health Connect, read it against a baseline, and plan the next week. |
 | [Home Cooking](skills/home_cooking/SKILL.md) | Cook Chinese home dishes from a technique first method, with per serving recipes, kitchen setup, weekly planning and general nutrition knowledge. |

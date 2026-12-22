@@ -1,0 +1,4 @@
+name: "game_shader_cache_tuning"
+title: "Game Shader Cache and VRAM Tuning"
+description: "Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM."
+category: "Work and knowledge"

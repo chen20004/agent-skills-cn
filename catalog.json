@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 62,
+  "skill_count": 63,
   "skills": [
     {
       "name": "account_security_notice_triage",
@@ -135,6 +135,13 @@
       "description": "Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game.",
       "category": "Work and knowledge",
       "path": "skills/game_save_backup"
+    },
+    {
+      "name": "game_shader_cache_tuning",
+      "title": "Game Shader Cache and VRAM Tuning",
+      "description": "Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM.",
+      "category": "Work and knowledge",
+      "path": "skills/game_shader_cache_tuning"
     },
     {
       "name": "grok_x_search",
