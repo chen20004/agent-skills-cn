@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-一套面向中文用户的 AI Agent 技能（Skills）合集，共 63 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
+一套面向中文用户的 AI Agent 技能（Skills）合集，共 64 个技能，覆盖短视频创作、研究写作、理财、健康、旅行、办公自动化与开发者工作流。
 
 每个技能是一个自包含目录：`SKILL.md` 写清触发场景、输入、工作流、检查清单与交付标准；`skill.yaml` 提供名称、标题、简介与分类，方便 Agent 框架索引和加载。技能以可移植的 Markdown 工作流为主，不绑定单一模型，可适配 Muse、Codex、Claude Code 等支持 Skills 的 Agent 环境（涉及平台专有工具的步骤需按目标环境替换）。
 
@@ -98,6 +98,7 @@ python3 tools/skillctl.py install pc_build_config --to ~/.agent/skills
 | [Short-Form Trend Research](skills/short_form_trend_research/SKILL.md) | Find what is trending on TikTok, Shorts and Reels, explain why a video went viral, and turn trends into hooks and video ideas. |
 | [Skill Creator](skills/skill_creator/SKILL.md) | Create a new Muse skill from scratch, improve an existing one, and test it with test prompts and evaluation before saving it. |
 | [Social Media Research](skills/social_media_research/SKILL.md) | Find outlier posts, mine comments, tear down competitors and discover trends on public social platforms, and turn the findings into a usable playbook. |
+| [Source-Bound Exam Review](skills/source_bound_exam_review/SKILL.md) | Build exam review material from the user's own slides, textbook edition or sample paper, with provenance marked per item so supplemented content is never presented as a confirmed exam point. |
 | [Translation Workflow](skills/translation_workflow/SKILL.md) | Translate between Chinese and English with locked terminology, a translationese check and timing-safe subtitle translation for academic, document and subtitle work. |
 | [Validate User Run Config](skills/validate_user_run_config/SKILL.md) | Validate a config, key binding or script file before the user runs it on their own machine, so duplicate bindings, native and mod key collisions and unverified mappings are caught before delivery. |
 | [Video Background Music Brief](skills/video_music_brief/SKILL.md) | Turn a video topic into a scene first music brief with tempo, form and mix notes, so the soundtrack fits the voiceover instead of fighting it. |
@@ -116,7 +117,7 @@ $ python3 tools/skillctl.py categories
 Business                                 1
 Health and fitness                       3
 Travel and local plans                   1
-Work and knowledge                       58
+Work and knowledge                       59
 
 $ python3 tools/skillctl.py search game
 game_mod_troubleshooting   Diagnose modded PC game crashes...
@@ -125,7 +126,7 @@ open_world_graphics_tuning Tune an open-world PC game for stable FPS...
 game_recording_workflow    Record PC gameplay without tanking FPS...
 
 $ python3 tools/validate_skills.py
-OK: 63 skills validated
+OK: 64 skills validated
 ```
 
 ## 结构与兼容性
