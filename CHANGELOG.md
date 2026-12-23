@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `source_bound_exam_review`（Source-Bound Exam Review，共 64 个技能）：从用户自己的课件、教材版次或样卷做期末复习，每条内容标注来源（课件页码/样卷/补充/未核实），补充内容不冒充已确认考点，新课件到齐后逐条对账并退役旧版。
+
 - 新增技能 `game_shader_cache_tuning`（Game Shader Cache and VRAM Tuning，共 63 个技能）：先用可重复路线与 1% low 区分着色器编译卡顿、显存不足与算力饱和，再决定是否重建缓存，并按显存预算分配纹理与光追设置。
 
 - 新增技能 `free_api_credit_checkin`（Free API Credit Check-In，共 62 个技能）：免费 API 额度先证明能在受支持客户端真实花费、再每日签到累积；报告按到期顺序给出今日先花顺序，余额不等于可用价值。
