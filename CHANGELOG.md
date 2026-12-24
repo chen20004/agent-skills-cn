@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `survey_questionnaire_pretest`（Survey Questionnaire Design and Pretest，共 65 个技能）：先把构念映射到题项、逐题排查双重问题与诱导性措辞，再用目标人群出声思考与小规模预测试验证；活问卷先复制再改、逃逸选项标为非评分，模拟答卷只测逻辑不入数据。
+
 - 新增技能 `source_bound_exam_review`（Source-Bound Exam Review，共 64 个技能）：从用户自己的课件、教材版次或样卷做期末复习，每条内容标注来源（课件页码/样卷/补充/未核实），补充内容不冒充已确认考点，新课件到齐后逐条对账并退役旧版。
 
 - 新增技能 `game_shader_cache_tuning`（Game Shader Cache and VRAM Tuning，共 63 个技能）：先用可重复路线与 1% low 区分着色器编译卡顿、显存不足与算力饱和，再决定是否重建缓存，并按显存预算分配纹理与光追设置。

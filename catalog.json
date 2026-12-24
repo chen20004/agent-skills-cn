@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 64,
+  "skill_count": 65,
   "skills": [
     {
       "name": "account_security_notice_triage",
@@ -373,6 +373,13 @@
       "description": "Build exam review material from the user's own slides, textbook edition or sample paper, with provenance marked per item so supplemented content is never presented as a confirmed exam point.",
       "category": "Work and knowledge",
       "path": "skills/source_bound_exam_review"
+    },
+    {
+      "name": "survey_questionnaire_pretest",
+      "title": "Survey Questionnaire Design and Pretest",
+      "description": "Design and pretest a research questionnaire: map items to constructs, catch leading and double-barrelled wording, pilot with real respondents, and fix flaws before formal collection.",
+      "category": "Work and knowledge",
+      "path": "skills/survey_questionnaire_pretest"
     },
     {
       "name": "translation_workflow",
