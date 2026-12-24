@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 64 AI agent skills for Chinese-speaking users,
+A collection of 65 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -72,6 +72,7 @@ See the [Chinese README](README.md) for the full skill index,
 | [Skill Creator](skills/skill_creator/SKILL.md) | Create a new Muse skill from scratch, improve an existing one, and test it with test prompts and evaluation before saving it. |
 | [Social Media Research](skills/social_media_research/SKILL.md) | Find outlier posts, mine comments, tear down competitors and discover trends on public social platforms, and turn the findings into a usable playbook. |
 | [Source-Bound Exam Review](skills/source_bound_exam_review/SKILL.md) | Build exam review material from the user's own slides, textbook edition or sample paper, with provenance marked per item so supplemented content is never presented as a confirmed exam point. |
+| [Survey Questionnaire Design and Pretest](skills/survey_questionnaire_pretest/SKILL.md) | Design and pretest a research questionnaire: map items to constructs, catch leading and double-barrelled wording, pilot with real respondents, and fix flaws before formal collection. |
 | [Social Publishing Browser Preflight](skills/social_publishing_browser_preflight/SKILL.md) | Verify the signed-in account and preserve the exact approved post before a browser publish, so an expired login stops the run early instead of failing mid-publish. |
 | [Translation Workflow](skills/translation_workflow/SKILL.md) | Translate between Chinese and English with locked terminology, a translationese check and timing-safe subtitle translation for academic, document and subtitle work. |
 | [Travel and Food Planning](skills/travel_food_planning/SKILL.md) | Plan a trip with a day by day itinerary, a local food guide, safety notes and a budget, researched across five areas in parallel. |
