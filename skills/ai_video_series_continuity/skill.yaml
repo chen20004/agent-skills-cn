@@ -1,0 +1,4 @@
+name: "ai_video_series_continuity"
+title: "AI Video Series Continuity"
+description: "Keep one locked character and story state across independently generated AI video segments, with a frame check of every segment before stitching or delivery."
+category: "Work and knowledge"

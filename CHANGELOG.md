@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `ai_video_series_continuity`（AI Video Series Continuity，共 66 个技能）：多段 AI 视频先锁角色表与逐段故事状态、提示词逐字复用角色描述，每段抽首/中/尾帧核对人物、发型、服装与道具后才拼接，漂移段重生成不靠快剪遮盖。
+
 - 新增技能 `survey_questionnaire_pretest`（Survey Questionnaire Design and Pretest，共 65 个技能）：先把构念映射到题项、逐题排查双重问题与诱导性措辞，再用目标人群出声思考与小规模预测试验证；活问卷先复制再改、逃逸选项标为非评分，模拟答卷只测逻辑不入数据。
 
 - 新增技能 `source_bound_exam_review`（Source-Bound Exam Review，共 64 个技能）：从用户自己的课件、教材版次或样卷做期末复习，每条内容标注来源（课件页码/样卷/补充/未核实），补充内容不冒充已确认考点，新课件到齐后逐条对账并退役旧版。
