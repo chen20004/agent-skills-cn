@@ -1,6 +1,6 @@
 # Agent Skills CN
 
-A collection of 65 AI agent skills for Chinese-speaking users,
+A collection of 66 AI agent skills for Chinese-speaking users,
 covering short-video creation, research and writing, personal finance, health,
 travel and office automation.
 
@@ -90,3 +90,4 @@ See the [Chinese README](README.md) for the full skill index,
 | [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
 | [PC Thermal Tuning](skills/pc_thermal_tuning/SKILL.md) | Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load. |
 | [AI Subscription Audit](skills/ai_subscription_audit/SKILL.md) | Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates. |
+| [AI Video Series Continuity](skills/ai_video_series_continuity/SKILL.md) | Keep one locked character and story state across independently generated AI video segments, with a frame check of every segment before stitching or delivery. |
