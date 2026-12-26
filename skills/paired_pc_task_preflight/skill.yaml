@@ -1,0 +1,4 @@
+name: "paired_pc_task_preflight"
+title: "Paired PC Task Preflight"
+description: "Before promising a task on the user's paired PC, prove the exact control, capture or local-hardware primitive, state its ceiling up front, and diagnose a dropped connection by layer."
+category: "Work and knowledge"

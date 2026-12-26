@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 66,
+  "skill_count": 67,
   "skills": [
     {
       "name": "account_security_notice_triage",
@@ -261,6 +261,13 @@
       "description": "Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route.",
       "category": "Work and knowledge",
       "path": "skills/open_world_graphics_tuning"
+    },
+    {
+      "name": "paired_pc_task_preflight",
+      "title": "Paired PC Task Preflight",
+      "description": "Before promising a task on the user's paired PC, prove the exact control, capture or local-hardware primitive, state its ceiling up front, and diagnose a dropped connection by layer.",
+      "category": "Work and knowledge",
+      "path": "skills/paired_pc_task_preflight"
     },
     {
       "name": "pc_build_config",
