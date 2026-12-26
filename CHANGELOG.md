@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `paired_pc_task_preflight`（Paired PC Task Preflight，共 67 个技能）：操作用户配对电脑前先实测控制/截图/按键原语并在首条回复说清上限，管理员窗口、按键只能点按、云浏览器够不到本地硬件等限制不靠重试硬闯；远程连接掉线按睡眠/网络/服务分层诊断，私钥与临时远控密码不经聊天传递。
+
 - 新增技能 `ai_video_series_continuity`（AI Video Series Continuity，共 66 个技能）：多段 AI 视频先锁角色表与逐段故事状态、提示词逐字复用角色描述，每段抽首/中/尾帧核对人物、发型、服装与道具后才拼接，漂移段重生成不靠快剪遮盖。
 
 - 新增技能 `survey_questionnaire_pretest`（Survey Questionnaire Design and Pretest，共 65 个技能）：先把构念映射到题项、逐题排查双重问题与诱导性措辞，再用目标人群出声思考与小规模预测试验证；活问卷先复制再改、逃逸选项标为非评分，模拟答卷只测逻辑不入数据。
