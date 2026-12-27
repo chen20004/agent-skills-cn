@@ -1,0 +1,4 @@
+name: "game_launcher_fork_trial"
+title: "Game Launcher Fork Trial"
+description: "Evaluate a community fork or new launcher build without risking a working install: verify provenance and hashes, trial in a separate folder, back up saves, and keep a tested rollback."
+category: "Work and knowledge"

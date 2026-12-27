@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "0.1.0",
-  "skill_count": 67,
+  "skill_count": 68,
   "skills": [
     {
       "name": "account_security_notice_triage",
@@ -121,6 +121,13 @@
       "description": "Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order.",
       "category": "Work and knowledge",
       "path": "skills/free_api_credit_checkin"
+    },
+    {
+      "name": "game_launcher_fork_trial",
+      "title": "Game Launcher Fork Trial",
+      "description": "Evaluate a community fork or new launcher build without risking a working install: verify provenance and hashes, trial in a separate folder, back up saves, and keep a tested rollback.",
+      "category": "Work and knowledge",
+      "path": "skills/game_launcher_fork_trial"
     },
     {
       "name": "game_mod_troubleshooting",

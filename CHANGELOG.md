@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 新增技能 `game_launcher_fork_trial`（Game Launcher Fork Trial，共 68 个技能）：社区分支/继任启动器先核来源与哈希、与已知可用版分目录试用，存档与按键先备份、同一场景同口径测帧时间与显存后再决定切换、留守或等反馈，不覆盖唯一能玩的安装。
+
 - 新增技能 `paired_pc_task_preflight`（Paired PC Task Preflight，共 67 个技能）：操作用户配对电脑前先实测控制/截图/按键原语并在首条回复说清上限，管理员窗口、按键只能点按、云浏览器够不到本地硬件等限制不靠重试硬闯；远程连接掉线按睡眠/网络/服务分层诊断，私钥与临时远控密码不经聊天传递。
 
 - 新增技能 `ai_video_series_continuity`（AI Video Series Continuity，共 66 个技能）：多段 AI 视频先锁角色表与逐段故事状态、提示词逐字复用角色描述，每段抽首/中/尾帧核对人物、发型、服装与道具后才拼接，漂移段重生成不靠快剪遮盖。
