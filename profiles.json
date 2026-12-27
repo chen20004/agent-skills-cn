@@ -1,0 +1,83 @@
+[
+  {
+    "id": "short-video",
+    "title_zh": "短视频创作者",
+    "description_zh": "先做账号定位和抖音拆解，再写口播、排分镜、剪片并复盘留存。",
+    "skills": [
+      "personal_brand",
+      "douyin_video_teardown",
+      "video_script_hooks",
+      "voiceover_storyboard",
+      "chinese_subtitle_workflow",
+      "concat_video_editing",
+      "video_packaging_growth",
+      "social_publishing_browser_preflight"
+    ]
+  },
+  {
+    "id": "thesis",
+    "title_zh": "毕业论文",
+    "description_zh": "从材料提炼和问卷预测试走到数据展示、证据复核、英文摘要和答辩。",
+    "skills": [
+      "content_distill",
+      "survey_questionnaire_pretest",
+      "data_visualization",
+      "human_first_writing",
+      "fact_check_bs",
+      "translation_workflow",
+      "dashi_ppt",
+      "public_speaking"
+    ]
+  },
+  {
+    "id": "finals",
+    "title_zh": "期末复习",
+    "description_zh": "先按课件划分考点，再提炼练习卡、核对补充说法，用间隔回忆和小习惯落实每日复习。",
+    "skills": [
+      "source_bound_exam_review",
+      "content_distill",
+      "fact_check_bs",
+      "memory_retrieval_learning",
+      "psychology_habits"
+    ]
+  },
+  {
+    "id": "finance",
+    "title_zh": "个人理财",
+    "description_zh": "先定收支目标和清理重复订阅，再研究持仓、设提醒、按月核对净资产。",
+    "skills": [
+      "personal_finance_planning",
+      "ai_subscription_audit",
+      "ashare_research",
+      "price_alert_monitoring",
+      "monthly_money_review"
+    ]
+  },
+  {
+    "id": "gaming",
+    "title_zh": "游戏玩家",
+    "description_zh": "先备份存档再试用启动器，排查模组和显存问题，调好画质与键位后录制高光。",
+    "skills": [
+      "game_save_backup",
+      "game_launcher_fork_trial",
+      "game_mod_troubleshooting",
+      "game_shader_cache_tuning",
+      "open_world_graphics_tuning",
+      "key_binding_design",
+      "validate_user_run_config",
+      "game_recording_workflow"
+    ]
+  },
+  {
+    "id": "english",
+    "title_zh": "英语学习",
+    "description_zh": "从口语定级和情景纠错开始，结合中英对照、错句复习和演讲排练巩固表达。",
+    "skills": [
+      "english_speaking_practice",
+      "translation_workflow",
+      "content_distill",
+      "memory_retrieval_learning",
+      "public_speaking"
+    ]
+  }
+]
