@@ -1,35 +1,28 @@
 # AGENTS.md
 
-Guidance for AI coding agents (Codex, Claude Code, Muse and similar)
-working in this repository.
+## Repository contract
 
-## What this repository is
+Agent Skills CN is an offline catalog, search engine and package manager for Chinese-speaking users. Use Python 3.10+ standard library and plain browser JavaScript. Use UTF-8, LF, `pathlib` and portable relative paths. Do not add network calls to discovery, installation, export, generation or analysis.
 
-A collection of portable agent skills for Chinese-speaking users. Each skill
-is a directory under `skills/` containing `SKILL.md` (the workflow) and
-`skill.yaml` (name, title, description, category). `catalog.json` aggregates
-every skill card; `tools/skillctl.py` lists, searches and installs skills;
-`tools/validate_skills.py` checks structural consistency.
+## Sources
 
-## Rules for changes
+- Keep one stable lowercase directory per skill. Its name must match `skill.yaml`. Read the workflow before changing its card. Do not rewrite `SKILL.md` to improve a static score.
+- `skills/*/skill.yaml` is the only source of skill metadata. Use the double-quoted scalar format in [the authoring guide](docs/authoring-a-skill.md). A skill has one of the categories defined in `tools/skill_data.py`. Preserve existing `legacy_category` values.
+- `related` contains optional navigation links. Only `requires` determines execution order. Keep prerequisites acyclic and list them before their dependents in `profiles.json`.
+- Keep triggers, inputs, numbered steps, checks, delivery format and boundaries explicit. Credit upstream methods in the workflow and `ATTRIBUTION.md`. Never add credentials, personal data, unlicensed assets, piracy, cheats or verification bypasses.
+- The package digest covers relative filenames and bytes of every regular file inside a skill. Keep build debris out of those directories. Preserve user files outside the manifest and keep prior versions recoverable.
 
-- One skill per directory; `skill.yaml` `name` must match the directory name.
-- Adding or renaming a skill requires updating the README index table,
-  `README.en.md`, and `catalog.json` in the same change.
-- Methods adapted from public projects keep their source link in the skill
-  and an entry in `ATTRIBUTION.md`. Do not present upstream work as original.
-- Never commit secrets, personal data, or third-party assets without a
-  redistribution license. No pirated resources, cracks, cheats or
-  verification-bypass instructions.
-- Keep skills as executable workflows: trigger, inputs, numbered steps,
-  verification checks, and the exact deliverable shape.
+## Generated files and maintenance
 
-## Verify before committing
+Edit prose outside the generated regions of the READMEs and site. Leave each marker pair in place. Do not hand-edit `catalog.json`, `search-index.json` or `docs/quality-report.md`. When changing ranking, update both `tools/skill_search.py` and the JavaScript in `docs/index.html`. Both readers use the same postings, length normalization, weights, rounding and tie-break.
+
+From the project root, rebuild before reviewing a change.
 
 ```bash
+python3 tools/build_catalog.py
+python3 tools/quality_report.py
 python3 tools/validate_skills.py
-python3 -m unittest discover -s tests
+python3 tools/build_catalog.py --check
 ```
 
-Both must pass. CI runs the same commands on every push and pull request.
-Update `CHANGELOG.md` (Unreleased) for user-visible changes.
+Include the regenerated assets with their sources. Record visible changes in `CHANGELOG.md` under Unreleased. CI validates the structure, checks generated discovery files and runs the existing unit suite. See [getting started](docs/getting-started.md) for usage and [FAQ](docs/faq.md) for compatibility and recovery.

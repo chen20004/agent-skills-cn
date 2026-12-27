@@ -1,21 +1,37 @@
-# FAQ
+# 常见问题
 
-**Which agents can use these skills?**
-Any agent that can read Markdown instructions. The workflows were developed
-with Muse and reference tools such as web search, browsing and subagents;
-map those steps to the equivalent capability in Codex, Claude Code or your own
-framework.
+## 断网时能做什么？
 
-**Why is there a skill.yaml next to every SKILL.md?**
-It is a machine-readable index card (name, title, description, category) so a
-framework can list, search and route to skills without parsing prose.
-`catalog.json` aggregates all cards for programmatic use.
+检索、推荐、安装、管理、导出、生成目录和质量分析都在本地完成。单独保存 [index.html](index.html) 即可浏览和搜索。页面不执行命令。某些技能在实际执行中需要网页、账号、外部服务或专用工具，须按目标环境适配。
 
-**Are all methods original?**
-No, and the repository says so where it matters: skills adapted from public
-projects keep their source links, summarized in `ATTRIBUTION.md`. The MIT
-license covers this repository's original text and tooling.
+## 搜索为什么命中了正文里的词？
 
-**How do I request a new skill?**
-Open an issue with the skill-proposal template: the task, the inputs, and what
-a good deliverable looks like.
+索引覆盖英文名、中英文标题、中文关键词、标签、中英文简介和整篇工作流。中文按相邻两字切分，英文统一大小写并简化复数和动词后缀。多个词只要命中一项就能入选。BM25F 分别按字段长度归一化词频，标题和关键词权重高于正文，重复查询词只计一次。网页和 CLI 共用倒排表、参数及六位小数的排序精度，同分按英文名升序。单字检索覆盖有限，建议使用两字以上的词组。
+
+## 旧分类还能用吗？
+
+可以。`Business`、`Health and fitness`、`Travel and local plans`、`Work and knowledge` 按迁移前的成员查询，映射保存在 `catalog.json` 的 `category_aliases`。用 `search --category "Health and fitness"` 或 `list --category "Health and fitness"`。新分类名请用 `categories` 查看。
+
+## 为什么推荐数量超过了上限？
+
+`--limit` 只约束直接命中项。`requires` 决定执行顺序，推荐会补齐间接前置。`related` 只用于浏览，可以互相推荐。如果每个节点都至少有两个相关链接，有限图必然有环，因此只对执行依赖做 DFS 禁环。多个步骤共享的前置只计一次。
+
+## 怎么判断要不要更新？
+
+`status` 比较安装文件、锁记录和当前仓库的内容摘要。SHA-256 的输入是按相对路径排序的“路径、文件摘要”二元组数组，以紧凑 JSON 和 UTF-8 编码。正文、卡片或附带文件变化都会改变结果。来源版本取自安装时的目录版本，同一版本内仍可通过摘要发现更新。这里只对比本地仓库，不检查远程发布。
+
+## 更新后本地文件在哪里？
+
+旧版目录完整保存在安装根目录的 `.skillctl-backups/<备份编号>/content`。编号见 `status --json` 的 `backup` 字段。使用 `rollback` 恢复。卸载不会清理历史备份。请保护锁文件和备份目录，避免多个进程同时写同一安装目录。
+
+## 能直接装进其他 Agent 吗？
+
+工作流以 Markdown 编写，可交给能读取文本的 Agent。`export` 为 Codex、Claude Code 和 Cursor 生成对应布局和转换说明。工作流中的工具调用、登录状态和审批步骤仍需人工核对。导出时只包含选定技能。
+
+## 如何维护自己的版本？
+
+修改卡片或工作流后按[编写指南](authoring-a-skill.md)重新生成。遇到旧数据先运行 `python3 tools/build_catalog.py --check` 查看过期文件。质量报告使用静态信号，未命中某节时请回读原文。重复度只衡量文本特征。
+
+## 来源和许可在哪里？
+
+原创内容采用 [MIT License](../LICENSE)。借鉴公开项目的方法保留了原文链接，汇总见 [ATTRIBUTION.md](../ATTRIBUTION.md)。提议新增技能时，可用仓库的 skill proposal 模板写清任务、输入和交付要求。

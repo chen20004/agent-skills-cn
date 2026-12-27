@@ -1,483 +1,2525 @@
 {
   "name": "agent-skills-cn",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "skill_count": 68,
+  "categories": {
+    "视频制作": "Video production",
+    "自媒体与增长": "Social media and audience growth",
+    "研究与写作": "Research and writing",
+    "学习与考试": "Learning and exams",
+    "理财与消费": "Personal finance and spending",
+    "健康与生活": "Health and daily life",
+    "旅行与摄影": "Travel and photography",
+    "游戏与硬件": "Gaming and hardware",
+    "办公与职场": "Office and careers",
+    "开发与 AI 工具": "Development and AI tools"
+  },
+  "category_aliases": {
+    "Business": [
+      "social_publishing_browser_preflight"
+    ],
+    "Health and fitness": [
+      "health_data_review",
+      "home_cooking",
+      "psychology_habits"
+    ],
+    "Travel and local plans": [
+      "travel_food_planning"
+    ],
+    "Work and knowledge": [
+      "account_security_notice_triage",
+      "ai_subscription_audit",
+      "ai_video_series_continuity",
+      "ashare_research",
+      "chinese_subtitle_workflow",
+      "concat_video_editing",
+      "content_distill",
+      "cover_poster_design",
+      "dashi_ppt",
+      "data_visualization",
+      "debate_dual_review",
+      "digital_human_video",
+      "douyin_video_teardown",
+      "english_speaking_practice",
+      "fact_check_bs",
+      "find_skills",
+      "free_api_credit_checkin",
+      "game_launcher_fork_trial",
+      "game_mod_troubleshooting",
+      "game_recording_workflow",
+      "game_save_backup",
+      "game_shader_cache_tuning",
+      "grok_x_search",
+      "home_organization",
+      "hot_topic_briefing",
+      "human_first_writing",
+      "key_binding_design",
+      "last30days_research",
+      "legal_basics",
+      "livestream_sales_kol",
+      "loop_engineering",
+      "memory_retrieval_learning",
+      "monthly_money_review",
+      "muse_life_skills_cn",
+      "nuwa_thinking_distill",
+      "open_world_graphics_tuning",
+      "paired_pc_task_preflight",
+      "pc_build_config",
+      "pc_thermal_tuning",
+      "personal_brand",
+      "personal_finance_planning",
+      "photo_contest_submission",
+      "photography_composition",
+      "price_alert_monitoring",
+      "prompt_engineering",
+      "public_speaking",
+      "python_office_automation",
+      "resume_interview",
+      "short_form_trend_research",
+      "skill_creator",
+      "social_media_research",
+      "source_bound_exam_review",
+      "survey_questionnaire_pretest",
+      "translation_workflow",
+      "validate_user_run_config",
+      "video_music_brief",
+      "video_packaging_growth",
+      "video_prompt",
+      "video_script_hooks",
+      "viral_video_deconstruction",
+      "voiceover_storyboard",
+      "web_scraping_scrapling",
+      "xiaohongshu_ops"
+    ]
+  },
   "skills": [
     {
       "name": "account_security_notice_triage",
       "title": "Account Security Notice Triage",
       "description": "Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps.",
-      "category": "Work and knowledge",
-      "path": "skills/account_security_notice_triage"
+      "category": "开发与 AI 工具",
+      "title_zh": "排查陌生登录和应用授权通知",
+      "description_zh": "对照通知时间、近期注册记录和授权范围判断风险，按严重程度列出撤销授权与恢复账号的操作。",
+      "keywords_zh": [
+        "账号被盗",
+        "异地登录",
+        "陌生授权",
+        "安全提醒",
+        "不是我登录的",
+        "撤销权限",
+        "找回账号"
+      ],
+      "tags": [
+        "账号安全",
+        "风险管理",
+        "故障排查"
+      ],
+      "related": [
+        "social_publishing_browser_preflight",
+        "paired_pc_task_preflight",
+        "ai_subscription_audit"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 10,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/account_security_notice_triage",
+      "sha256": "1fab6df6389a5010db0514a20a41d99ef066b9f6c73c1642c80b7ad2b54e2e56"
     },
     {
       "name": "ai_subscription_audit",
       "title": "AI Subscription Audit",
       "description": "Audit overlapping AI subscriptions: map what each plan actually covers, find duplicate capability, and decide keep, downgrade or cancel with renewal dates.",
-      "category": "Work and knowledge",
-      "path": "skills/ai_subscription_audit"
+      "category": "理财与消费",
+      "title_zh": "AI 会员续费与重复订阅盘点",
+      "description_zh": "按真实使用场景比较各套餐功能和月均费用，列出保留、降级或取消的理由及最晚操作日。",
+      "keywords_zh": [
+        "AI会员",
+        "订阅管理",
+        "自动续费",
+        "取消订阅",
+        "重复扣费",
+        "值不值得",
+        "省钱",
+        "套餐对比",
+        "存钱"
+      ],
+      "tags": [
+        "预算",
+        "账单",
+        "决策",
+        "AI工具"
+      ],
+      "related": [
+        "monthly_money_review",
+        "personal_finance_planning",
+        "free_api_credit_checkin"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/ai_subscription_audit",
+      "sha256": "7234816518d31b7696d7e86cd237ba0e26081cc224920c8bcb16b8a5a5dbffe4"
     },
     {
       "name": "ai_video_series_continuity",
       "title": "AI Video Series Continuity",
       "description": "Keep one locked character and story state across independently generated AI video segments, with a frame check of every segment before stitching or delivery.",
-      "category": "Work and knowledge",
-      "path": "skills/ai_video_series_continuity"
+      "category": "视频制作",
+      "title_zh": "多段 AI 视频角色与剧情衔接",
+      "description_zh": "先锁定人设和每段剧情状态，再抽查首中尾帧，筛掉服装、道具或动作接不上的片段。",
+      "keywords_zh": [
+        "人物一致性",
+        "角色漂移",
+        "AI视频",
+        "连续剧",
+        "多镜头",
+        "换脸了",
+        "穿帮",
+        "接不上"
+      ],
+      "tags": [
+        "视频生成",
+        "质量检查",
+        "分镜"
+      ],
+      "related": [
+        "voiceover_storyboard",
+        "digital_human_video",
+        "concat_video_editing"
+      ],
+      "requires": [
+        "video_prompt"
+      ],
+      "difficulty": 3,
+      "minutes": 50,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/ai_video_series_continuity",
+      "sha256": "e94d7b0618ae691530eedd26e78a93257666b499bcfa4338bd4a42d820216020"
     },
     {
       "name": "ashare_research",
       "title": "A-Share Research",
       "description": "Research a listed A-share company through financials, valuation history, news and screening, for study only.",
-      "category": "Work and knowledge",
-      "path": "skills/ashare_research"
+      "category": "理财与消费",
+      "title_zh": "A 股公司财报与估值研究",
+      "description_zh": "核对股票代码，结合现金流、历史估值、同行和公告整理研究笔记，列明风险并仅供学习。",
+      "keywords_zh": [
+        "A股",
+        "看财报",
+        "估值",
+        "选股",
+        "股票研究",
+        "基金持仓",
+        "上市公司",
+        "基本面",
+        "理财"
+      ],
+      "tags": [
+        "数据分析",
+        "信息核验",
+        "投资研究"
+      ],
+      "related": [
+        "price_alert_monitoring",
+        "monthly_money_review",
+        "fact_check_bs",
+        "data_visualization"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/ashare_research",
+      "sha256": "1f4e6077ad7d0a007e01c515c947c819455c8429ad84c35d7e5fd9c10307bac6"
     },
     {
       "name": "chinese_subtitle_workflow",
       "title": "Chinese Subtitle Workflow",
       "description": "Produce accurate Chinese subtitles for a short video from its narration script, with timing and proofing checks.",
-      "category": "Work and knowledge",
-      "path": "skills/chinese_subtitle_workflow"
+      "category": "视频制作",
+      "title_zh": "给口播视频配中文字幕",
+      "description_zh": "按原稿把台词拆成每行最多十二个汉字的字幕，逐句对齐音轨并核对数字和专名。",
+      "keywords_zh": [
+        "加字幕",
+        "字幕校对",
+        "口播",
+        "断句",
+        "时间轴",
+        "字幕不同步",
+        "听写",
+        "短视频"
+      ],
+      "tags": [
+        "字幕",
+        "视频剪辑",
+        "质量检查"
+      ],
+      "related": [
+        "translation_workflow",
+        "voiceover_storyboard",
+        "concat_video_editing"
+      ],
+      "requires": [
+        "video_script_hooks"
+      ],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/chinese_subtitle_workflow",
+      "sha256": "e57c7cbc453b1156e22cf4ef078f0b69b485ca358ec9882c03bc03458cb71875"
     },
     {
       "name": "concat_video_editing",
       "title": "Concat Video Editing",
       "description": "Plan and produce short vertical videos with Concat, the free open source video editor, and hand the user a ready edit spec plus a finished clip.",
-      "category": "Work and knowledge",
-      "path": "skills/concat_video_editing"
+      "category": "视频制作",
+      "title_zh": "用 Concat 剪竖屏短片",
+      "description_zh": "按发布平台和片长安排前三秒、逐段字幕与片尾引导，整理出可在 Concat 复用的剪辑时间线。",
+      "keywords_zh": [
+        "剪视频",
+        "竖屏",
+        "短视频剪辑",
+        "卡点",
+        "剪片",
+        "时间线",
+        "成片",
+        "自动字幕"
+      ],
+      "tags": [
+        "视频剪辑",
+        "分镜",
+        "内容创作"
+      ],
+      "related": [
+        "chinese_subtitle_workflow",
+        "video_music_brief",
+        "game_recording_workflow",
+        "video_packaging_growth"
+      ],
+      "requires": [
+        "voiceover_storyboard"
+      ],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/concat_video_editing",
+      "sha256": "2f37065f09f23b3dbff3ce55d12850bfed272c141f761dfb99170f72258ff603"
     },
     {
       "name": "content_distill",
       "title": "Content Distill",
       "description": "Distill a book, long video, podcast or course into a set of executable skills with verified capability cards, not summaries.",
-      "category": "Work and knowledge",
-      "path": "skills/content_distill"
+      "category": "学习与考试",
+      "title_zh": "把书、课程和播客变成练习卡",
+      "description_zh": "从原文或逐字稿提取可执行的方法，回查证据并用新情境试用，做成能反复练习的能力卡。",
+      "keywords_zh": [
+        "读书笔记",
+        "拆书",
+        "提炼知识",
+        "课程总结",
+        "长视频",
+        "播客",
+        "怎么学会",
+        "复习卡"
+      ],
+      "tags": [
+        "深度阅读",
+        "资料整理",
+        "学习计划"
+      ],
+      "related": [
+        "memory_retrieval_learning",
+        "source_bound_exam_review",
+        "nuwa_thinking_distill",
+        "skill_creator"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/content_distill",
+      "sha256": "3a75229adabc45d7e4489f324b1aee271a77d2e662d5ce316088732b6f5e40c9"
     },
     {
       "name": "cover_poster_design",
       "title": "Cover and Poster Design",
       "description": "Turn one sentence into an outline, a cover and a batch of matching content pages for an image text post, with style held across the set.",
-      "category": "Work and knowledge",
-      "path": "skills/cover_poster_design"
+      "category": "办公与职场",
+      "title_zh": "成套图文封面与内页设计",
+      "description_zh": "从一句简报扩展出每页一个重点的大纲，先定封面，再统一内页的配色、字体和版式。",
+      "keywords_zh": [
+        "封面设计",
+        "海报",
+        "图文排版",
+        "做封面",
+        "小红书配图",
+        "长图",
+        "套图",
+        "内页"
+      ],
+      "tags": [
+        "视觉设计",
+        "内容创作",
+        "自媒体"
+      ],
+      "related": [
+        "xiaohongshu_ops",
+        "dashi_ppt",
+        "photography_composition",
+        "video_packaging_growth"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/cover_poster_design",
+      "sha256": "b1c1eae8c28a9110330a31942f3080b913b47f64674ed6b30c9d96b4967a682d"
     },
     {
       "name": "dashi_ppt",
       "title": "Dashi PPT",
       "description": "Build polished presentation decks in 12 visual themes, editable in the browser and exportable as HTML, PDF or real editable PPTX.",
-      "category": "Work and knowledge",
-      "path": "skills/dashi_ppt"
+      "category": "办公与职场",
+      "title_zh": "制作可编辑的汇报与答辩 PPT",
+      "description_zh": "从材料和听众需求选定主题，先排每页论点再编排图文，按需交付可编辑 PPTX、HTML 或 PDF。",
+      "keywords_zh": [
+        "做PPT",
+        "幻灯片",
+        "汇报",
+        "毕业答辩",
+        "路演",
+        "演示文稿",
+        "课件",
+        "可编辑PPT",
+        "工作总结"
+      ],
+      "tags": [
+        "视觉设计",
+        "演讲",
+        "写作"
+      ],
+      "related": [
+        "data_visualization",
+        "public_speaking",
+        "cover_poster_design",
+        "human_first_writing"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/dashi_ppt",
+      "sha256": "72c5dfdc33664c3adba47a4b1b71479d1a738868dfa5947159572e9cdc846e28"
     },
     {
       "name": "data_visualization",
       "title": "Data Visualization",
       "description": "Turn data into the simplest chart that answers the reader question, with one palette, one scale and verified numbers.",
-      "category": "Work and knowledge",
-      "path": "skills/data_visualization"
+      "category": "办公与职场",
+      "title_zh": "按读者问题选图并校对数据",
+      "description_zh": "分清趋势、对比、排名等表达目标，选最简明的图表，并在绘制前统一刻度、配色和数值口径。",
+      "keywords_zh": [
+        "数据可视化",
+        "做图表",
+        "柱状图",
+        "折线图",
+        "数据分析",
+        "怎么画图",
+        "报表",
+        "图表选择"
+      ],
+      "tags": [
+        "数据分析",
+        "视觉设计",
+        "质量检查"
+      ],
+      "related": [
+        "dashi_ppt",
+        "python_office_automation",
+        "survey_questionnaire_pretest",
+        "monthly_money_review"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/data_visualization",
+      "sha256": "0c5bbbaade440b5a75568ffcad730edca8d5e77b8786122a4c54e023c9b0c27c"
     },
     {
       "name": "debate_dual_review",
       "title": "Debate and Dual Blind Review",
       "description": "Settle a choice with two blind subagent sides that argue and cross check each other, then decide on verified evidence.",
-      "category": "Work and knowledge",
-      "path": "skills/debate_dual_review"
+      "category": "研究与写作",
+      "title_zh": "方案辩论与双盲审稿",
+      "description_zh": "让两方先独立评估方案，再交叉复核对方的证据，区分需要二选一的决策和单稿挑错。",
+      "keywords_zh": [
+        "双盲评审",
+        "论文审稿",
+        "哪个好",
+        "二选一",
+        "方案对比",
+        "挑毛病",
+        "辩论",
+        "决策分析"
+      ],
+      "tags": [
+        "决策",
+        "质量检查",
+        "论证"
+      ],
+      "related": [
+        "fact_check_bs",
+        "human_first_writing",
+        "nuwa_thinking_distill"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/debate_dual_review",
+      "sha256": "0eb35aea486c999e3b9374f5ed7f1d64871091b1f54d460bd744055bad35c7b2"
     },
     {
       "name": "digital_human_video",
       "title": "Digital Human Talking Head Video",
       "description": "Plan a lip synced digital human video from one photo and one script, with a cost gate, segment checks and a packaging spec.",
-      "category": "Work and knowledge",
-      "path": "skills/digital_human_video"
+      "category": "视频制作",
+      "title_zh": "用照片规划数字人口播",
+      "description_zh": "从正面照和声音设定出发，把台词切成短段，先算成本再逐段检查口型和人物外观。",
+      "keywords_zh": [
+        "数字人",
+        "照片说话",
+        "对口型",
+        "虚拟主播",
+        "口播视频",
+        "配音",
+        "唇形同步"
+      ],
+      "tags": [
+        "视频生成",
+        "口播",
+        "预算",
+        "质量检查"
+      ],
+      "related": [
+        "ai_video_series_continuity",
+        "chinese_subtitle_workflow",
+        "video_prompt"
+      ],
+      "requires": [
+        "video_script_hooks"
+      ],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/digital_human_video",
+      "sha256": "5cb3f30b5457c132f9db4132d7112a13c90e3e26dfee556c77a809c9026f1a06"
     },
     {
       "name": "douyin_video_teardown",
       "title": "Douyin Video Teardown",
       "description": "Turn one Douyin video into an 11 field teardown card with a reusable template and five topic variations.",
-      "category": "Work and knowledge",
-      "path": "skills/douyin_video_teardown"
+      "category": "自媒体与增长",
+      "title_zh": "抖音短视频拆解与选题仿写",
+      "description_zh": "看完一条抖音视频，按时间记录台词和互动数据，整理成十一项拆解卡、复用模板和五个衍生选题。",
+      "keywords_zh": [
+        "抖音",
+        "短视频",
+        "抖音涨粉",
+        "爆款拆解",
+        "拆视频",
+        "对标账号",
+        "仿写",
+        "选题",
+        "爆款模板"
+      ],
+      "tags": [
+        "自媒体",
+        "竞品分析",
+        "内容创作",
+        "选题"
+      ],
+      "related": [
+        "viral_video_deconstruction",
+        "video_script_hooks",
+        "video_packaging_growth",
+        "social_media_research"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/douyin_video_teardown",
+      "sha256": "e203784599c3c0aa83035af7a009262da9f1bd18ed4b509fbee3bd2d0de3728d"
     },
     {
       "name": "english_speaking_practice",
       "title": "English Speaking Practice",
       "description": "Run leveled English speaking practice for Chinese learners: place the learner on a TOEIC or IELTS band, roleplay real scenes, correct sentence by sentence, and recycle errors until they stick.",
-      "category": "Work and knowledge",
-      "path": "skills/english_speaking_practice"
+      "category": "学习与考试",
+      "title_zh": "英语口语定级与情景陪练",
+      "description_zh": "用五分钟估计口语难度，在真实场景中逐句纠错和复述，再从错句记录安排下次练习。",
+      "keywords_zh": [
+        "英语学习",
+        "英语口语",
+        "雅思",
+        "托业",
+        "练口语",
+        "英语对话",
+        "陪练",
+        "纠错",
+        "开口说"
+      ],
+      "tags": [
+        "英语",
+        "情景练习",
+        "错题复盘"
+      ],
+      "related": [
+        "memory_retrieval_learning",
+        "translation_workflow",
+        "public_speaking",
+        "resume_interview"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/english_speaking_practice",
+      "sha256": "000cbfa2c7d61a702591d4f90f9ba0a388ba7708d5c856595a44e4b920c0996c"
     },
     {
       "name": "fact_check_bs",
       "title": "Fact Check a Claim",
       "description": "Check a viral video, article or post claim by claim against sources, give each claim a verdict, and score the whole piece.",
-      "category": "Work and knowledge",
-      "path": "skills/fact_check_bs"
+      "category": "研究与写作",
+      "title_zh": "逐条核查网传说法",
+      "description_zh": "把文章或视频拆成可验证的事实，逐项附上来源和判定，再评估整篇内容的可信度。",
+      "keywords_zh": [
+        "事实核查",
+        "真的假的",
+        "辟谣",
+        "查证",
+        "谣言",
+        "核实数据",
+        "找出处",
+        "可信度",
+        "打假"
+      ],
+      "tags": [
+        "信息核验",
+        "资料整理",
+        "质量检查"
+      ],
+      "related": [
+        "last30days_research",
+        "human_first_writing",
+        "debate_dual_review",
+        "hot_topic_briefing"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/fact_check_bs",
+      "sha256": "0df8925a791fb5395d35f4585e597a736705d09366fa825900dbc682cfd79228"
     },
     {
       "name": "find_skills",
       "title": "Find Skills",
       "description": "Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse.",
-      "category": "Work and knowledge",
-      "path": "skills/find_skills"
+      "category": "开发与 AI 工具",
+      "title_zh": "查找、筛选与安装 Agent 技能",
+      "description_zh": "先弄清任务和运行环境，再对比技能目录与公开项目，核验来源和质量后说明如何适配 Muse。",
+      "keywords_zh": [
+        "找技能",
+        "安装技能",
+        "有没有插件",
+        "技能搜索",
+        "扩展功能",
+        "技能市场",
+        "Muse",
+        "GitHub"
+      ],
+      "tags": [
+        "AI工具",
+        "工具配置",
+        "信息核验"
+      ],
+      "related": [
+        "skill_creator",
+        "prompt_engineering",
+        "loop_engineering"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/find_skills",
+      "sha256": "37e87ce3b39927bc48801e3f31382d1184ab8b47b5a00b7eeeeda14ce467fd7d"
     },
     {
       "name": "free_api_credit_checkin",
       "title": "Free API Credit Check-In",
       "description": "Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order.",
-      "category": "Work and knowledge",
-      "path": "skills/free_api_credit_checkin"
+      "category": "开发与 AI 工具",
+      "title_zh": "核实免费 API 签到额度能否使用",
+      "description_zh": "逐站核对模型权限和客户端支持，先验证能用的额度，再按到期顺序整理余额和使用优先级。",
+      "keywords_zh": [
+        "免费API",
+        "签到领额度",
+        "模型额度",
+        "余额用不了",
+        "客户端配置",
+        "每日签到",
+        "调用失败"
+      ],
+      "tags": [
+        "AI工具",
+        "工具配置",
+        "预算",
+        "账号安全"
+      ],
+      "related": [
+        "ai_subscription_audit",
+        "account_security_notice_triage",
+        "paired_pc_task_preflight"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/free_api_credit_checkin",
+      "sha256": "da644e0bfe5dcb2c5af6c6484f4fd707c3f15bce75e0842869660daf5a41e18e"
     },
     {
       "name": "game_launcher_fork_trial",
       "title": "Game Launcher Fork Trial",
       "description": "Evaluate a community fork or new launcher build without risking a working install: verify provenance and hashes, trial in a separate folder, back up saves, and keep a tested rollback.",
-      "category": "Work and knowledge",
-      "path": "skills/game_launcher_fork_trial"
+      "category": "游戏与硬件",
+      "title_zh": "游戏启动器分支对比与隔离试用",
+      "description_zh": "先备份存档、核对版本来源与文件哈希，再在独立目录同场景测帧时间和显存，判断是否切换。",
+      "keywords_zh": [
+        "启动器",
+        "社区分支",
+        "哪个好用",
+        "新版本",
+        "回退",
+        "游戏闪退",
+        "帧率对比",
+        "显存占用",
+        "试用"
+      ],
+      "tags": [
+        "性能优化",
+        "备份恢复",
+        "风险管理",
+        "决策"
+      ],
+      "related": [
+        "game_mod_troubleshooting",
+        "game_shader_cache_tuning",
+        "open_world_graphics_tuning",
+        "validate_user_run_config"
+      ],
+      "requires": [
+        "game_save_backup"
+      ],
+      "difficulty": 3,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/game_launcher_fork_trial",
+      "sha256": "15cb2b36e56bee1a2e524ae4b7dd8aae987ebf19f66ae0a4f0a329d15c0c8df8"
     },
     {
       "name": "game_mod_troubleshooting",
       "title": "Game Mod Troubleshooting",
       "description": "Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups.",
-      "category": "Work and knowledge",
-      "path": "skills/game_mod_troubleshooting"
+      "category": "游戏与硬件",
+      "title_zh": "从日志定位游戏模组闪退",
+      "description_zh": "读崩溃日志和生效配置，逐一排查按键冲突、缓存与显存，在原来出错的场景验证修复。",
+      "keywords_zh": [
+        "游戏闪退",
+        "MOD冲突",
+        "崩溃日志",
+        "进不去游戏",
+        "模组",
+        "装了就崩",
+        "按键失灵",
+        "卡死"
+      ],
+      "tags": [
+        "故障排查",
+        "备份恢复",
+        "游戏配置"
+      ],
+      "related": [
+        "game_shader_cache_tuning",
+        "key_binding_design",
+        "validate_user_run_config",
+        "game_launcher_fork_trial"
+      ],
+      "requires": [
+        "game_save_backup"
+      ],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/game_mod_troubleshooting",
+      "sha256": "98d4d795b5e1125065ffb9f5abc0d54296a7ba9caadb28c033022ebc1620e7de"
     },
     {
       "name": "game_recording_workflow",
       "title": "Game Recording and Short Clip Workflow",
       "description": "Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks.",
-      "category": "Work and knowledge",
-      "path": "skills/game_recording_workflow"
+      "category": "游戏与硬件",
+      "title_zh": "低掉帧游戏录屏与精彩片段剪辑",
+      "description_zh": "按显卡挑编码器，分轨录音并设置回放缓冲，用一分钟压力场景估算掉帧和磁盘用量再裁竖屏。",
+      "keywords_zh": [
+        "游戏录屏",
+        "录制掉帧",
+        "OBS",
+        "精彩集锦",
+        "回放缓冲",
+        "分轨录音",
+        "码率",
+        "高光剪辑"
+      ],
+      "tags": [
+        "视频剪辑",
+        "性能优化",
+        "声音设计"
+      ],
+      "related": [
+        "concat_video_editing",
+        "open_world_graphics_tuning",
+        "video_music_brief",
+        "game_shader_cache_tuning"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/game_recording_workflow",
+      "sha256": "1f1c35ea191ef14aabf631ee4f59305276e7cea2521576d95a5f1312e4ea50e5"
     },
     {
       "name": "game_save_backup",
       "title": "Game Save Backup and Migration",
       "description": "Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game.",
-      "category": "Work and knowledge",
-      "path": "skills/game_save_backup"
+      "category": "游戏与硬件",
+      "title_zh": "游戏存档备份、迁移与恢复",
+      "description_zh": "找全本地存档并校验副本，先处理云同步冲突，再用空槽恢复并进游戏核实进度。",
+      "keywords_zh": [
+        "存档备份",
+        "换电脑",
+        "迁移存档",
+        "云存档冲突",
+        "丢档",
+        "恢复进度",
+        "读档",
+        "存档在哪"
+      ],
+      "tags": [
+        "备份恢复",
+        "风险管理",
+        "游戏配置"
+      ],
+      "related": [
+        "game_launcher_fork_trial",
+        "game_mod_troubleshooting",
+        "key_binding_design"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/game_save_backup",
+      "sha256": "449f76cdf3787272992b9e7debba7cbb8a30a0102b081bc6aa8d0d7d28cdec22"
     },
     {
       "name": "game_shader_cache_tuning",
       "title": "Game Shader Cache and VRAM Tuning",
       "description": "Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM.",
-      "category": "Work and knowledge",
-      "path": "skills/game_shader_cache_tuning"
+      "category": "游戏与硬件",
+      "title_zh": "排查着色器卡顿与显存爆满",
+      "description_zh": "在同一路线比较帧时间和低帧表现，分清编译卡顿、显存不足与算力瓶颈，再决定是否重建缓存。",
+      "keywords_zh": [
+        "着色器缓存",
+        "编译卡顿",
+        "爆显存",
+        "掉帧",
+        "一卡一卡",
+        "着色器编译",
+        "显存占用",
+        "帧时间",
+        "VRAM",
+        "1% low"
+      ],
+      "tags": [
+        "性能优化",
+        "故障排查",
+        "游戏配置"
+      ],
+      "related": [
+        "open_world_graphics_tuning",
+        "pc_thermal_tuning",
+        "game_mod_troubleshooting",
+        "game_recording_workflow"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/game_shader_cache_tuning",
+      "sha256": "a1e0031120a2d89110c4599b73a1d21ec544893747c9eb6579da26ce55e53eca"
     },
     {
       "name": "grok_x_search",
       "title": "Grok X Search",
       "description": "Search public posts on X through Grok Build for reactions, quotes and hot discussions, read only, with a Grok subscription.",
-      "category": "Work and knowledge",
-      "path": "skills/grok_x_search"
+      "category": "研究与写作",
+      "title_zh": "用 Grok 查找 X 上的原帖和反应",
+      "description_zh": "先确认 Grok Build 能用，再只读检索 X 上的公开讨论，回到原帖核对引语和上下文。",
+      "keywords_zh": [
+        "推特搜索",
+        "X平台",
+        "Grok",
+        "找原帖",
+        "海外舆情",
+        "网友怎么说",
+        "热门讨论"
+      ],
+      "tags": [
+        "趋势研究",
+        "信息核验",
+        "工具配置"
+      ],
+      "related": [
+        "last30days_research",
+        "social_media_research",
+        "fact_check_bs"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/grok_x_search",
+      "sha256": "037cf228ec5269284f0f38242d451f6ad28e92ae2d81b041422e64b99ae8b4f1"
     },
     {
       "name": "health_data_review",
       "title": "Health Data Review",
       "description": "Take a daily health snapshot from Apple Health or Health Connect, read it against a baseline, and plan the next week.",
-      "category": "Health and fitness",
-      "path": "skills/health_data_review"
+      "category": "健康与生活",
+      "title_zh": "用睡眠和心率数据安排下一周",
+      "description_zh": "将睡眠、步数和静息心率等可用数据与个人基线比较，标出变化并据此调整下周活动。",
+      "keywords_zh": [
+        "健康数据",
+        "睡眠",
+        "心率",
+        "步数",
+        "手表数据",
+        "运动恢复",
+        "睡得好吗",
+        "苹果健康",
+        "HRV"
+      ],
+      "tags": [
+        "健康记录",
+        "数据分析",
+        "定期复盘"
+      ],
+      "related": [
+        "psychology_habits",
+        "home_cooking",
+        "data_visualization"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Health and fitness",
+      "path": "skills/health_data_review",
+      "sha256": "5a1eb86c2a2410dabfcb344dabe327398365a5d51a0c3d2607272b5e16a228ef"
     },
     {
       "name": "home_cooking",
       "title": "Home Cooking",
       "description": "Cook Chinese home dishes from a technique first method, with per serving recipes, kitchen setup, weekly planning and general nutrition knowledge.",
-      "category": "Health and fitness",
-      "path": "skills/home_cooking"
+      "category": "健康与生活",
+      "title_zh": "按人数和忌口安排一周家常菜",
+      "description_zh": "根据冰箱存货、人数、过敏原和厨具选择烹饪方法，给出每人用量、做法与一周菜单。",
+      "keywords_zh": [
+        "家常菜",
+        "今天吃什么",
+        "做饭",
+        "一周菜谱",
+        "备餐",
+        "食材用量",
+        "下厨",
+        "营养搭配"
+      ],
+      "tags": [
+        "餐饮",
+        "行动计划",
+        "居家"
+      ],
+      "related": [
+        "health_data_review",
+        "home_organization",
+        "travel_food_planning"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Health and fitness",
+      "path": "skills/home_cooking",
+      "sha256": "593414ad0e5d8b6068fe217e04f16a5ca867a5f2b46fc8140d70b8fbb57037d9"
     },
     {
       "name": "home_organization",
       "title": "Home Organization",
       "description": "Plan whole home storage, run a renovation stage by stage, check quotes and contracts, and keep the home tidy after moving in.",
-      "category": "Work and knowledge",
-      "path": "skills/home_organization"
+      "category": "健康与生活",
+      "title_zh": "全屋收纳规划与装修验收",
+      "description_zh": "先给物品分配收纳位置，再按施工顺序核对报价、合同和验收要点，安排入住后的整理习惯。",
+      "keywords_zh": [
+        "装修避坑",
+        "收纳",
+        "柜子怎么做",
+        "装修报价",
+        "验房",
+        "整理房间",
+        "家装合同",
+        "搬家"
+      ],
+      "tags": [
+        "居家",
+        "预算",
+        "质量检查"
+      ],
+      "related": [
+        "legal_basics",
+        "home_cooking",
+        "personal_finance_planning",
+        "psychology_habits"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/home_organization",
+      "sha256": "5e2b95dbce7b9bb9795586e0f00e2fee9582166633fe154b5cfd0c0940ccd47a"
     },
     {
       "name": "hot_topic_briefing",
       "title": "Hot Topic Daily Briefing",
       "description": "Run a daily hot topic briefing with event grouping and double scoring, and turn the top events into short video ideas.",
-      "category": "Work and knowledge",
-      "path": "skills/hot_topic_briefing"
+      "category": "自媒体与增长",
+      "title_zh": "把每日热点变成视频选题",
+      "description_zh": "先合并多家来源的同一事件，按两个维度打分写成简报，再把重点事件改成短视频切入点。",
+      "keywords_zh": [
+        "热点日报",
+        "热搜",
+        "蹭热点",
+        "今日新闻",
+        "短视频选题",
+        "热点追踪",
+        "早报"
+      ],
+      "tags": [
+        "选题",
+        "趋势研究",
+        "信息核验",
+        "自媒体"
+      ],
+      "related": [
+        "last30days_research",
+        "short_form_trend_research",
+        "fact_check_bs",
+        "video_script_hooks"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/hot_topic_briefing",
+      "sha256": "80ae689fe3af91e1dc4bdbb607b515b4f70a674c32ddd24cb8db767f2e7c703d"
     },
     {
       "name": "human_first_writing",
       "title": "Human First Writing",
       "description": "Write with a six role workflow that researches, drafts, edits and fact checks in order, in a concrete human voice.",
-      "category": "Work and knowledge",
-      "path": "skills/human_first_writing"
+      "category": "研究与写作",
+      "title_zh": "从查资料到定稿的六步写作",
+      "description_zh": "将策划、调研、起草、编辑和核查分给六个角色，依据事实表改掉空话并保留作者口吻。",
+      "keywords_zh": [
+        "写文章",
+        "毕业论文",
+        "润色",
+        "去AI味",
+        "改稿",
+        "写作",
+        "初稿",
+        "说人话",
+        "文案"
+      ],
+      "tags": [
+        "写作",
+        "信息核验",
+        "内容创作"
+      ],
+      "related": [
+        "fact_check_bs",
+        "debate_dual_review",
+        "translation_workflow",
+        "last30days_research"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/human_first_writing",
+      "sha256": "629fd756ba5315912af29760317b1daf9e1e1c42f7d795edb19526b15a0b16b7"
     },
     {
       "name": "key_binding_design",
       "title": "Key Binding Design",
       "description": "Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery.",
-      "category": "Work and knowledge",
-      "path": "skills/key_binding_design"
+      "category": "游戏与硬件",
+      "title_zh": "规划游戏键位并排除冲突",
+      "description_zh": "按步行、驾驶等场景列出动作和常用按键，扫描重复绑定，备份配置后逐项在游戏里验证。",
+      "keywords_zh": [
+        "键位设置",
+        "改键",
+        "按键冲突",
+        "键盘映射",
+        "按了没反应",
+        "快捷键",
+        "鼠标侧键"
+      ],
+      "tags": [
+        "游戏配置",
+        "质量检查",
+        "备份恢复"
+      ],
+      "related": [
+        "validate_user_run_config",
+        "game_mod_troubleshooting",
+        "game_save_backup"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/key_binding_design",
+      "sha256": "e3ddd84879c0d9cada16fd7ec958ec29cc5f4cdb465608a75b86cad6d18054a6"
     },
     {
       "name": "last30days_research",
       "title": "Last 30 Days Research",
       "description": "Research any topic across the last 30 days from many social and news sources, scored by real engagement, and synthesized into a cited brief.",
-      "category": "Work and knowledge",
-      "path": "skills/last30days_research"
+      "category": "研究与写作",
+      "title_zh": "近三十天跨平台专题调研",
+      "description_zh": "限定最近三十天的时间窗，按真实互动量筛选新闻和社媒讨论，整理一份带出处的研究简报。",
+      "keywords_zh": [
+        "最近一个月",
+        "近30天",
+        "调研报告",
+        "行业动态",
+        "舆情分析",
+        "最近怎么样",
+        "趋势分析",
+        "找资料"
+      ],
+      "tags": [
+        "趋势研究",
+        "资料整理",
+        "信息核验"
+      ],
+      "related": [
+        "grok_x_search",
+        "social_media_research",
+        "hot_topic_briefing",
+        "fact_check_bs"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/last30days_research",
+      "sha256": "9b737f365dbdcd320889975103aa7b12e7a9b8ccff4d52a14fd3d1d0085f55ce"
     },
     {
       "name": "legal_basics",
       "title": "Legal Basics",
       "description": "Sort out everyday legal questions into structured facts, check contract clauses against a checklist, and lay out rights protection steps as general education, never as specific legal advice.",
-      "category": "Work and knowledge",
-      "path": "skills/legal_basics"
+      "category": "健康与生活",
+      "title_zh": "日常纠纷事实整理与合同初查",
+      "description_zh": "把纠纷整理成时间线和证据清单，核对合同条款与维权路径，列出需向执业律师确认的问题。",
+      "keywords_zh": [
+        "法律常识",
+        "合同审查",
+        "消费维权",
+        "纠纷",
+        "被坑了怎么办",
+        "证据整理",
+        "怎么投诉",
+        "律师咨询"
+      ],
+      "tags": [
+        "信息核验",
+        "风险管理",
+        "资料整理"
+      ],
+      "related": [
+        "fact_check_bs",
+        "home_organization",
+        "muse_life_skills_cn"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/legal_basics",
+      "sha256": "17670d88f38eee632c28e4dc12bb0938296b7179220d4c33d7c62a8514f249b1"
     },
     {
       "name": "livestream_sales_kol",
       "title": "Knowledge Style Livestream Selling",
       "description": "Write knowledge style livestream sales copy in the Dong Yuhui method, with a story score, a five step script and a minute by minute stream plan.",
-      "category": "Work and knowledge",
-      "path": "skills/livestream_sales_kol"
+      "category": "自媒体与增长",
+      "title_zh": "知识型直播带货话术与排期",
+      "description_zh": "评估商品产地和工艺能否讲成故事，再按五步写带货话术并排出逐分钟直播流程。",
+      "keywords_zh": [
+        "直播带货",
+        "卖货",
+        "产品卖点",
+        "直播脚本",
+        "主播话术",
+        "怎么介绍产品",
+        "排品",
+        "商品故事"
+      ],
+      "tags": [
+        "口播",
+        "营销",
+        "脚本",
+        "排期"
+      ],
+      "related": [
+        "public_speaking",
+        "video_script_hooks",
+        "personal_brand",
+        "social_publishing_browser_preflight"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/livestream_sales_kol",
+      "sha256": "be2e4346c3a38fa4b8ff081141430e13e823d6bb29dc9d5075720c3a25f9947d"
     },
     {
       "name": "loop_engineering",
       "title": "Loop Engineering",
       "description": "Design guardrailed agentic loops from five patterns, with stop conditions, caps and a separate evaluator, built on cron jobs and subagents.",
-      "category": "Work and knowledge",
-      "path": "skills/loop_engineering"
+      "category": "开发与 AI 工具",
+      "title_zh": "给智能体循环设置停止条件",
+      "description_zh": "按任务选择循环方式，在运行前限定次数与成本，分开生成和评估角色并保留检查记录。",
+      "keywords_zh": [
+        "智能体循环",
+        "自动执行",
+        "定时任务",
+        "死循环",
+        "自动迭代",
+        "停止条件",
+        "多智能体",
+        "工作流"
+      ],
+      "tags": [
+        "自动化",
+        "AI工具",
+        "风险管理"
+      ],
+      "related": [
+        "skill_creator",
+        "prompt_engineering",
+        "debate_dual_review"
+      ],
+      "requires": [
+        "prompt_engineering"
+      ],
+      "difficulty": 3,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/loop_engineering",
+      "sha256": "ba02a2929845b75e4511c55788b777dba138baca80c5bb2181474e2657880d48"
     },
     {
       "name": "memory_retrieval_learning",
       "title": "Memory Retrieval and Learning",
       "description": "Build evidence based learning plans with spaced repetition, retrieval practice and interleaving, and track retention until it sticks.",
-      "category": "Work and knowledge",
-      "path": "skills/memory_retrieval_learning"
+      "category": "学习与考试",
+      "title_zh": "用间隔复习和主动回忆备考",
+      "description_zh": "按考试日期和每天可用时间排复习间隔，交错练习不同题型，根据回忆成功率调整进度。",
+      "keywords_zh": [
+        "期末复习",
+        "背书",
+        "记不住",
+        "记忆曲线",
+        "闪卡",
+        "背单词",
+        "备考",
+        "复习计划",
+        "考试及格"
+      ],
+      "tags": [
+        "学习计划",
+        "错题复盘",
+        "习惯培养"
+      ],
+      "related": [
+        "source_bound_exam_review",
+        "content_distill",
+        "english_speaking_practice",
+        "psychology_habits"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/memory_retrieval_learning",
+      "sha256": "76e77c72a4a4aa2ece212a897de20f2ce8a7adab67fc0564b823439482429c5c"
     },
     {
       "name": "monthly_money_review",
       "title": "Monthly Money Review",
       "description": "Take a monthly snapshot of balances and net worth, categorise spending, check fund goal progress and flag allocation drift without trading.",
-      "category": "Work and knowledge",
-      "path": "skills/monthly_money_review"
+      "category": "理财与消费",
+      "title_zh": "每月记账与净资产复盘",
+      "description_zh": "汇总账户余额、负债和分类开支，核对基金净值、存钱进度与资产配置偏差，不代替用户交易。",
+      "keywords_zh": [
+        "记账",
+        "月度复盘",
+        "钱花哪了",
+        "净资产",
+        "存钱",
+        "基金",
+        "理财",
+        "账单整理",
+        "收支"
+      ],
+      "tags": [
+        "账单",
+        "预算",
+        "数据分析",
+        "定期复盘"
+      ],
+      "related": [
+        "personal_finance_planning",
+        "price_alert_monitoring",
+        "ai_subscription_audit",
+        "muse_life_skills_cn"
+      ],
+      "requires": [
+        "personal_finance_planning"
+      ],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/monthly_money_review",
+      "sha256": "9bd483c17d60124c438fff32111c2fd1fde93830d4e9cfff65ade062b3672404"
     },
     {
       "name": "muse_life_skills_cn",
       "title": "Muse Life Skills in Chinese",
       "description": "Solve everyday Chinese life tasks in three steps, from price protection and ticket standby to bill sorting and photo search, using Muse tools directly.",
-      "category": "Work and knowledge",
-      "path": "skills/muse_life_skills_cn"
+      "category": "健康与生活",
+      "title_zh": "用 Muse 办理日常琐事",
+      "description_zh": "把查价保、候补车票、整理账单或找照片拆成三步，并标出需要本人登录或确认的环节。",
+      "keywords_zh": [
+        "生活助手",
+        "价保",
+        "退差价",
+        "抢票候补",
+        "找照片",
+        "整理账单",
+        "邮件退订",
+        "日程安排"
+      ],
+      "tags": [
+        "自动化",
+        "账单",
+        "出行",
+        "资料整理"
+      ],
+      "related": [
+        "monthly_money_review",
+        "travel_food_planning",
+        "account_security_notice_triage",
+        "legal_basics"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 10,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/muse_life_skills_cn",
+      "sha256": "bec1e8b0fa3901942cf220a286eb4424a21e174545b4b84f6b54d9f0e69e2a8b"
     },
     {
       "name": "nuwa_thinking_distill",
       "title": "Nuwa Thinking Distill",
       "description": "Distill a real person's thinking from their public works into five layers, then use that lens to analyze a decision or explain a topic.",
-      "category": "Work and knowledge",
-      "path": "skills/nuwa_thinking_distill"
+      "category": "研究与写作",
+      "title_zh": "从公开作品提炼人物思维方法",
+      "description_zh": "从书籍、访谈和演讲中提取五层思考框架，用它分析指定问题，并区分原话与推断。",
+      "keywords_zh": [
+        "人物研究",
+        "思维模型",
+        "他会怎么想",
+        "女娲",
+        "决策框架",
+        "观点提炼",
+        "人物分析"
+      ],
+      "tags": [
+        "决策",
+        "资料整理",
+        "深度阅读"
+      ],
+      "related": [
+        "content_distill",
+        "debate_dual_review",
+        "fact_check_bs"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 50,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/nuwa_thinking_distill",
+      "sha256": "9c4e36ca9c9aac1b45993516c705d8298e52803cac0b23121f998a6884b85528"
     },
     {
       "name": "open_world_graphics_tuning",
       "title": "Open World Graphics Tuning",
       "description": "Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route.",
-      "category": "Work and knowledge",
-      "path": "skills/open_world_graphics_tuning"
+      "category": "游戏与硬件",
+      "title_zh": "开放世界游戏画质与帧率调优",
+      "description_zh": "固定一条驾驶路线，按分辨率和显存预算逐组调整人群、超分与光追，记录稳定帧率的设置。",
+      "keywords_zh": [
+        "画质设置",
+        "提高帧率",
+        "FPS",
+        "开放世界",
+        "光追",
+        "显存",
+        "DLSS",
+        "掉帧",
+        "怎么调不卡",
+        "游戏优化"
+      ],
+      "tags": [
+        "性能优化",
+        "游戏配置",
+        "数据分析"
+      ],
+      "related": [
+        "game_shader_cache_tuning",
+        "pc_thermal_tuning",
+        "pc_build_config",
+        "game_recording_workflow"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/open_world_graphics_tuning",
+      "sha256": "79c7028bc45df12dafc4317fe7147e75cbaf02f2fdd53b8981bcf4e155275fae"
     },
     {
       "name": "paired_pc_task_preflight",
       "title": "Paired PC Task Preflight",
       "description": "Before promising a task on the user's paired PC, prove the exact control, capture or local-hardware primitive, state its ceiling up front, and diagnose a dropped connection by layer.",
-      "category": "Work and knowledge",
-      "path": "skills/paired_pc_task_preflight"
+      "category": "开发与 AI 工具",
+      "title_zh": "远程操作电脑前检查权限与连接",
+      "description_zh": "先实测截图、输入和本地硬件访问能力，说明操作上限，再分层排查休眠、网络或服务导致的掉线。",
+      "keywords_zh": [
+        "远程控制",
+        "配对电脑",
+        "连不上",
+        "远程掉线",
+        "截图黑屏",
+        "管理员权限",
+        "远程桌面",
+        "鼠标点不了"
+      ],
+      "tags": [
+        "工具配置",
+        "账号安全",
+        "故障排查",
+        "硬件"
+      ],
+      "related": [
+        "validate_user_run_config",
+        "account_security_notice_triage",
+        "free_api_credit_checkin"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/paired_pc_task_preflight",
+      "sha256": "8bb42a101ddbcf0982d424d5312671f1409e52131e511a6b1eb304b891145fc7"
     },
     {
       "name": "pc_build_config",
       "title": "PC Build Config",
       "description": "Build a complete PC parts list from a budget and purpose, with compatibility checks and prices verified against current sources.",
-      "category": "Work and knowledge",
-      "path": "skills/pc_build_config"
+      "category": "游戏与硬件",
+      "title_zh": "按预算出装机清单并核对兼容性",
+      "description_zh": "根据用途选齐处理器、显卡和其余配件，逐件核价并核对接口、机箱空间和供电。",
+      "keywords_zh": [
+        "电脑配置",
+        "配电脑",
+        "装机清单",
+        "攒机",
+        "显卡",
+        "主板兼容",
+        "电脑升级",
+        "预算装机",
+        "硬件搭配"
+      ],
+      "tags": [
+        "预算",
+        "硬件",
+        "质量检查"
+      ],
+      "related": [
+        "pc_thermal_tuning",
+        "open_world_graphics_tuning",
+        "game_shader_cache_tuning"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/pc_build_config",
+      "sha256": "1da22459e54d7eef7fba470606f09af3a6dc307bcfef61647a5bfa8a67d93778"
     },
     {
       "name": "pc_thermal_tuning",
       "title": "PC Thermal Tuning",
       "description": "Diagnose and fix PC overheating and thermal throttling: measure first, then fan curves, undervolting and airflow, verifying with a repeatable load.",
-      "category": "Work and knowledge",
-      "path": "skills/pc_thermal_tuning"
+      "category": "游戏与硬件",
+      "title_zh": "电脑过热降频与风扇调校",
+      "description_zh": "记录同一负载下的温度、频率和功耗，从清灰与风道开始调整，再对照复测数据判断改善幅度。",
+      "keywords_zh": [
+        "电脑发烫",
+        "温度高",
+        "降频",
+        "风扇曲线",
+        "散热",
+        "显卡降压",
+        "风扇太吵",
+        "笔记本过热"
+      ],
+      "tags": [
+        "性能优化",
+        "硬件",
+        "故障排查"
+      ],
+      "related": [
+        "pc_build_config",
+        "open_world_graphics_tuning",
+        "game_shader_cache_tuning"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/pc_thermal_tuning",
+      "sha256": "1b0e3bbaa37800856337fc8ea58dfc8dbcedeab4385f8311a021808d63065a11"
     },
     {
       "name": "personal_brand",
       "title": "Personal Brand Launch",
       "description": "Launch a personal IP account from zero with a seven stage interview that pins down a unique niche, one platform, reference accounts, a first milestone and a commitment mechanism, then saves it as a launch profile.",
-      "category": "Work and knowledge",
-      "path": "skills/personal_brand"
+      "category": "自媒体与增长",
+      "title_zh": "从零起号与个人定位访谈",
+      "description_zh": "通过七轮访谈确定账号受众、主平台和对标对象，把第一个里程碑与执行承诺写进起号档案。",
+      "keywords_zh": [
+        "自媒体",
+        "个人IP",
+        "怎么起号",
+        "从零开始",
+        "账号定位",
+        "抖音涨粉",
+        "做博主",
+        "个人品牌",
+        "找赛道"
+      ],
+      "tags": [
+        "自媒体",
+        "营销",
+        "行动计划"
+      ],
+      "related": [
+        "social_media_research",
+        "douyin_video_teardown",
+        "xiaohongshu_ops",
+        "video_packaging_growth"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/personal_brand",
+      "sha256": "e87aba7079e8cb4f82d76bdacfc9f5c4a9157360c218acd21cff235e049a1028"
     },
     {
       "name": "personal_finance_planning",
       "title": "Personal Finance Planning",
       "description": "Plan personal finances with a five pillar framework for cash flow, net worth, debt, emergency fund and investing, adapted to China, for education only.",
-      "category": "Work and knowledge",
-      "path": "skills/personal_finance_planning"
+      "category": "理财与消费",
+      "title_zh": "从收支到应急金的个人理财规划",
+      "description_zh": "先算税后结余和净资产，再排还债、应急金与长期投资的优先顺序，写清目标金额和日期。",
+      "keywords_zh": [
+        "个人理财",
+        "存钱",
+        "基金",
+        "攒钱",
+        "月光族",
+        "还债",
+        "应急金",
+        "预算",
+        "怎么理财",
+        "现金流"
+      ],
+      "tags": [
+        "预算",
+        "行动计划",
+        "投资研究"
+      ],
+      "related": [
+        "monthly_money_review",
+        "ai_subscription_audit",
+        "price_alert_monitoring",
+        "ashare_research"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/personal_finance_planning",
+      "sha256": "9ac6d176034cd7468706fdbdeee25e28d55f765a8fee6dc3a491fc3d0f7bf45a"
     },
     {
       "name": "photo_contest_submission",
       "title": "Photo Contest Submission",
       "description": "Find photo contests the photographer can realistically enter, verify eligibility from the original files, fill entry caps and categories, and submit with a read-back of each entry.",
-      "category": "Work and knowledge",
-      "path": "skills/photo_contest_submission"
+      "category": "旅行与摄影",
+      "title_zh": "摄影比赛选片与投稿核对",
+      "description_zh": "从原图 EXIF 和赛事规则确认资格，分配各组名额，按规格导出副本并记录作品编号与状态。",
+      "keywords_zh": [
+        "摄影比赛",
+        "照片投稿",
+        "参赛资格",
+        "EXIF",
+        "作品征集",
+        "怎么投稿",
+        "摄影大赛",
+        "选片"
+      ],
+      "tags": [
+        "摄影",
+        "信息核验",
+        "质量检查"
+      ],
+      "related": [
+        "photography_composition",
+        "travel_food_planning",
+        "cover_poster_design"
+      ],
+      "requires": [
+        "photography_composition"
+      ],
+      "difficulty": 2,
+      "minutes": 45,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/photo_contest_submission",
+      "sha256": "91b61f70008ff2d25dce5cac18333c6957c54f4bb36eb12bf1b1c5bbc0152e60"
     },
     {
       "name": "photography_composition",
       "title": "Photography Composition",
       "description": "Plan a shot, critique a photo and direct edits with first principles composition, light, lens and curation rules for portrait, travel, street and food photography.",
-      "category": "Work and knowledge",
-      "path": "skills/photography_composition"
+      "category": "旅行与摄影",
+      "title_zh": "旅行与街拍构图、用光和选片",
+      "description_zh": "从主体与杂物入手，按现场光线和焦段安排拍摄，给出人像、街景或美食照片的取舍与修改建议。",
+      "keywords_zh": [
+        "摄影构图",
+        "怎么拍好看",
+        "街拍",
+        "旅行摄影",
+        "人像",
+        "美食摄影",
+        "镜头焦段",
+        "修图",
+        "照片点评"
+      ],
+      "tags": [
+        "摄影",
+        "视觉设计",
+        "出行"
+      ],
+      "related": [
+        "photo_contest_submission",
+        "travel_food_planning",
+        "cover_poster_design"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/photography_composition",
+      "sha256": "b4e692d4ab0d4478a56f58c64d5e19e86ad2610e0fec9b20021ffcbaa4b54d29"
     },
     {
       "name": "price_alert_monitoring",
       "title": "Price and Holdings Monitoring",
       "description": "Watch a list of holdings and funds with alert rules and morning and evening digests.",
-      "category": "Work and knowledge",
-      "path": "skills/price_alert_monitoring"
+      "category": "理财与消费",
+      "title_zh": "基金与股票持仓提醒清单",
+      "description_zh": "核对每笔持仓代码，事先约定提醒条件，把盘中估值与收盘净值分开写进早晚简报。",
+      "keywords_zh": [
+        "基金",
+        "股票",
+        "持仓",
+        "盯盘",
+        "价格预警",
+        "到价提醒",
+        "净值",
+        "理财",
+        "涨跌提醒"
+      ],
+      "tags": [
+        "投资研究",
+        "自动化",
+        "定期复盘"
+      ],
+      "related": [
+        "monthly_money_review",
+        "ashare_research",
+        "personal_finance_planning"
+      ],
+      "requires": [
+        "personal_finance_planning"
+      ],
+      "difficulty": 2,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/price_alert_monitoring",
+      "sha256": "83f1aaed919e1d70ca0c71aec852c8ede37a7120ec83fbff64654541422f82fb"
     },
     {
       "name": "prompt_engineering",
       "title": "Prompt Engineering",
       "description": "Write better prompts with few shot examples, step by step reasoning, layered structure, testing and failure handling.",
-      "category": "Work and knowledge",
-      "path": "skills/prompt_engineering"
+      "category": "开发与 AI 工具",
+      "title_zh": "用示例和失败案例改进提示词",
+      "description_zh": "选取真实输入输出示例，分层写清目标、格式和异常处理，用同一组案例比较修改效果。",
+      "keywords_zh": [
+        "提示词优化",
+        "怎么提问",
+        "写指令",
+        "少样本",
+        "提示工程",
+        "输出不稳定",
+        "提示词模板",
+        "AI对话"
+      ],
+      "tags": [
+        "提示词",
+        "AI工具",
+        "质量检查"
+      ],
+      "related": [
+        "skill_creator",
+        "video_prompt",
+        "loop_engineering"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/prompt_engineering",
+      "sha256": "007f952f6d116c186834d6e59386a3a81e90184349464c064c6838bab15bf953"
     },
     {
       "name": "psychology_habits",
       "title": "Psychology Habits and Emotions",
       "description": "Build habits with the Four Laws of Behavior Change and work through difficult emotions with structured CBT thought records, as self help only, never as diagnosis or therapy.",
-      "category": "Health and fitness",
-      "path": "skills/psychology_habits"
+      "category": "健康与生活",
+      "title_zh": "用微习惯和思维记录应对拖延与情绪",
+      "description_zh": "把目标缩成两分钟能开始的行动，用思维记录区分事件、想法与感受，每周回看反复卡住的地方。",
+      "keywords_zh": [
+        "习惯养成",
+        "拖延",
+        "焦虑",
+        "情绪管理",
+        "坚持不下去",
+        "打卡",
+        "自律",
+        "思维记录",
+        "心理自助"
+      ],
+      "tags": [
+        "习惯培养",
+        "健康记录",
+        "定期复盘"
+      ],
+      "related": [
+        "health_data_review",
+        "memory_retrieval_learning",
+        "personal_brand"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Health and fitness",
+      "path": "skills/psychology_habits",
+      "sha256": "325b00ca50f6f08d8f17b702c9a17c48054e476937b557b5d8374a44f470f986"
     },
     {
       "name": "public_speaking",
       "title": "Public Speaking",
       "description": "Build, improve, prepare or rehearse a talk around one thread with three arguments, planned attention hooks and a strong close.",
-      "category": "Work and knowledge",
-      "path": "skills/public_speaking"
+      "category": "办公与职场",
+      "title_zh": "演讲稿组织与计时彩排",
+      "description_zh": "围绕一条主线安排三个论点，打磨开场和收尾，再用计时排练检查听众注意力与现场应对。",
+      "keywords_zh": [
+        "演讲稿",
+        "上台紧张",
+        "课堂展示",
+        "毕业答辩",
+        "口头汇报",
+        "演讲排练",
+        "怎么开场",
+        "发言稿"
+      ],
+      "tags": [
+        "演讲",
+        "口播",
+        "情景练习"
+      ],
+      "related": [
+        "dashi_ppt",
+        "english_speaking_practice",
+        "resume_interview",
+        "livestream_sales_kol"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/public_speaking",
+      "sha256": "e04b0427cd9373a72bd85e91dce7e8273bd026bed3870880258447c4f1a5e7a8"
     },
     {
       "name": "python_office_automation",
       "title": "Python Office Automation",
       "description": "Automate Excel, Word and PDF office work with small reviewed Python scripts, checked formulas and safe saves on shared files.",
-      "category": "Work and knowledge",
-      "path": "skills/python_office_automation"
+      "category": "办公与职场",
+      "title_zh": "用 Python 批量处理办公文件",
+      "description_zh": "先在副本上清点表头、公式和行数，再用可审阅的小脚本处理 Excel、Word 或 PDF 并核对输出。",
+      "keywords_zh": [
+        "办公自动化",
+        "批量处理",
+        "合并表格",
+        "Excel公式",
+        "Word文档",
+        "PDF提取",
+        "Python脚本",
+        "重复劳动"
+      ],
+      "tags": [
+        "自动化",
+        "数据分析",
+        "备份恢复",
+        "脚本"
+      ],
+      "related": [
+        "data_visualization",
+        "validate_user_run_config",
+        "web_scraping_scrapling"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/python_office_automation",
+      "sha256": "28df5d9959f6aaaca8fce51a2e71b816713eff416c39775d8eb5f27089a29b10"
     },
     {
       "name": "resume_interview",
       "title": "Resume and Interview",
       "description": "Write an ATS friendly resume with result based bullets and prepare coding, system design, behavioral and salary interviews step by step.",
-      "category": "Work and knowledge",
-      "path": "skills/resume_interview"
+      "category": "办公与职场",
+      "title_zh": "按岗位改简历与模拟面试",
+      "description_zh": "从招聘要求反查经历证据，用成果改写简历要点，再练习技术题、行为题与薪资沟通。",
+      "keywords_zh": [
+        "求职简历",
+        "面试准备",
+        "找工作",
+        "改简历",
+        "模拟面试",
+        "谈薪",
+        "校招",
+        "实习",
+        "自我介绍"
+      ],
+      "tags": [
+        "情景练习",
+        "写作",
+        "演讲"
+      ],
+      "related": [
+        "public_speaking",
+        "english_speaking_practice",
+        "human_first_writing",
+        "translation_workflow"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/resume_interview",
+      "sha256": "a8e5bd475de3751658276748fe9044ecf59e535fb8b4fa960606b39bd46710d7"
     },
     {
       "name": "short_form_trend_research",
       "title": "Short-Form Trend Research",
       "description": "Find what is trending on TikTok, Shorts and Reels, explain why a video went viral, and turn trends into hooks and video ideas.",
-      "category": "Work and knowledge",
-      "path": "skills/short_form_trend_research"
+      "category": "自媒体与增长",
+      "title_zh": "追踪海外短视频流行趋势",
+      "description_zh": "交叉核对 TikTok、Shorts 和 Reels 的增长信号，把热门形式、声音和标签改成适合自己受众的开场。",
+      "keywords_zh": [
+        "海外短视频",
+        "TikTok",
+        "追热点",
+        "热门BGM",
+        "爆款趋势",
+        "选题灵感",
+        "涨粉",
+        "国外抖音"
+      ],
+      "tags": [
+        "趋势研究",
+        "选题",
+        "自媒体"
+      ],
+      "related": [
+        "social_media_research",
+        "viral_video_deconstruction",
+        "hot_topic_briefing",
+        "video_script_hooks"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/short_form_trend_research",
+      "sha256": "b76e59a1f0893f07baefaca900dabb78ba4fa95e4a91c209e75438d2fa9bfd32"
     },
     {
       "name": "skill_creator",
       "title": "Skill Creator",
       "description": "Create a new Muse skill from scratch, improve an existing one, and test it with test prompts and evaluation before saving it.",
-      "category": "Work and knowledge",
-      "path": "skills/skill_creator"
+      "category": "开发与 AI 工具",
+      "title_zh": "把常用工作流写成 Agent 技能",
+      "description_zh": "从真实对话提取触发条件、步骤与交付格式，起草技能后用正反例改进描述和触发准确度。",
+      "keywords_zh": [
+        "创建技能",
+        "写技能",
+        "自定义技能",
+        "工作流封装",
+        "技能开发",
+        "触发条件",
+        "怎么做技能",
+        "技能优化"
+      ],
+      "tags": [
+        "AI工具",
+        "提示词",
+        "自动化",
+        "质量检查"
+      ],
+      "related": [
+        "find_skills",
+        "content_distill",
+        "loop_engineering"
+      ],
+      "requires": [
+        "prompt_engineering"
+      ],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/skill_creator",
+      "sha256": "2a236bfdbc00eee8705e60e69dababce2a5fde9cf645c28c778bc453722414ee"
     },
     {
       "name": "social_media_research",
       "title": "Social Media Research",
       "description": "Find outlier posts, mine comments, tear down competitors and discover trends on public social platforms, and turn the findings into a usable playbook.",
-      "category": "Work and knowledge",
-      "path": "skills/social_media_research"
+      "category": "自媒体与增长",
+      "title_zh": "从社媒爆帖和评论找用户需求",
+      "description_zh": "以账号常态表现为基准筛出异常热门的帖子，从评论和竞品内容里提炼可执行的运营做法。",
+      "keywords_zh": [
+        "社媒调研",
+        "竞品分析",
+        "爆帖",
+        "评论区",
+        "用户痛点",
+        "用户洞察",
+        "对标账号",
+        "同行怎么做"
+      ],
+      "tags": [
+        "竞品分析",
+        "趋势研究",
+        "用户研究",
+        "营销"
+      ],
+      "related": [
+        "short_form_trend_research",
+        "grok_x_search",
+        "last30days_research",
+        "xiaohongshu_ops"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/social_media_research",
+      "sha256": "d0e0328f566d81bf886280eb830c89476b93df3ede891afd4f25dc31bbba5368"
     },
     {
       "name": "social_publishing_browser_preflight",
       "title": "Social Publishing Browser Preflight",
       "description": "Verify the signed-in account and preserve the exact approved post before a browser publish, so an expired login stops the run early instead of failing mid-publish.",
-      "category": "Business",
-      "path": "skills/social_publishing_browser_preflight"
+      "category": "自媒体与增长",
+      "title_zh": "社媒发帖前核对账号与定稿",
+      "description_zh": "先确认浏览器登录的是目标账号，再核对获批文案与素材，发布后回读结果，登录过期就暂停。",
+      "keywords_zh": [
+        "发帖",
+        "抖音发布",
+        "发视频",
+        "登录失效",
+        "发错号",
+        "定时发布",
+        "发布检查",
+        "网页发布"
+      ],
+      "tags": [
+        "账号安全",
+        "质量检查",
+        "自媒体",
+        "自动化"
+      ],
+      "related": [
+        "account_security_notice_triage",
+        "xiaohongshu_ops",
+        "video_packaging_growth"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 5,
+      "legacy_category": "Business",
+      "path": "skills/social_publishing_browser_preflight",
+      "sha256": "db5217be90e382c1fb69c0dbc26af79e9901367db3f871dfc14f7e9e226296ca"
     },
     {
       "name": "source_bound_exam_review",
       "title": "Source-Bound Exam Review",
       "description": "Build exam review material from the user's own slides, textbook edition or sample paper, with provenance marked per item so supplemented content is never presented as a confirmed exam point.",
-      "category": "Work and knowledge",
-      "path": "skills/source_bound_exam_review"
+      "category": "学习与考试",
+      "title_zh": "按课件和样卷整理期末考点",
+      "description_zh": "按页标记每条考点的来源，区分老师讲过的内容和补充资料，配上模拟题、详解与考前安排。",
+      "keywords_zh": [
+        "期末考试",
+        "复习资料",
+        "整理课件",
+        "划重点",
+        "开卷考试",
+        "模拟题",
+        "样卷",
+        "考前突击",
+        "怎么及格"
+      ],
+      "tags": [
+        "学习计划",
+        "资料整理",
+        "信息核验",
+        "错题复盘"
+      ],
+      "related": [
+        "memory_retrieval_learning",
+        "content_distill",
+        "fact_check_bs",
+        "data_visualization"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 50,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/source_bound_exam_review",
+      "sha256": "ab5c4e761aac47d455ecd1e11ab28fffad94072c439f904b37324e428be14479"
     },
     {
       "name": "survey_questionnaire_pretest",
       "title": "Survey Questionnaire Design and Pretest",
       "description": "Design and pretest a research questionnaire: map items to constructs, catch leading and double-barrelled wording, pilot with real respondents, and fix flaws before formal collection.",
-      "category": "Work and knowledge",
-      "path": "skills/survey_questionnaire_pretest"
+      "category": "研究与写作",
+      "title_zh": "论文问卷设计与小样本预测试",
+      "description_zh": "逐题对齐研究维度，拆分诱导或一题多问的表述，再用访谈和试填结果决定哪些题要改。",
+      "keywords_zh": [
+        "调查问卷",
+        "问卷星",
+        "毕业论文",
+        "量表",
+        "维度表",
+        "预调查",
+        "题项设计",
+        "预测试",
+        "怎么改问卷"
+      ],
+      "tags": [
+        "用户研究",
+        "学术写作",
+        "质量检查",
+        "数据分析"
+      ],
+      "related": [
+        "data_visualization",
+        "human_first_writing",
+        "debate_dual_review",
+        "python_office_automation"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 60,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/survey_questionnaire_pretest",
+      "sha256": "814b9af37dfe5a19ea09d9d598d094e1a42f7aad29e3560cc4009205774de2e8"
     },
     {
       "name": "translation_workflow",
       "title": "Translation Workflow",
       "description": "Translate between Chinese and English with locked terminology, a translationese check and timing-safe subtitle translation for academic, document and subtitle work.",
-      "category": "Work and knowledge",
-      "path": "skills/translation_workflow"
+      "category": "学习与考试",
+      "title_zh": "中英论文、文档与字幕翻译",
+      "description_zh": "先锁定专业术语，再分段翻译并检查翻译腔，处理字幕时保留原有时间码。",
+      "keywords_zh": [
+        "中英互译",
+        "英译中",
+        "中译英",
+        "英文摘要",
+        "论文翻译",
+        "英语学习",
+        "字幕翻译",
+        "翻译腔",
+        "怎么翻"
+      ],
+      "tags": [
+        "英语",
+        "学术写作",
+        "字幕",
+        "写作"
+      ],
+      "related": [
+        "english_speaking_practice",
+        "chinese_subtitle_workflow",
+        "human_first_writing",
+        "content_distill"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/translation_workflow",
+      "sha256": "67ef493ce391a5f3216a91eb242ad9a145db4d58f7d54d34fcb29f1d5e7db8f0"
     },
     {
       "name": "travel_food_planning",
       "title": "Travel and Food Planning",
       "description": "Plan a trip with a day by day itinerary, a local food guide, safety notes and a budget, researched across five areas in parallel.",
-      "category": "Travel and local plans",
-      "path": "skills/travel_food_planning"
+      "category": "旅行与摄影",
+      "title_zh": "旅行路线与当地美食攻略",
+      "description_zh": "结合出行日期、预算和忌口，把交通、景点、美食和备选地点排进逐日行程表。",
+      "keywords_zh": [
+        "旅游攻略",
+        "旅行计划",
+        "去哪吃",
+        "自由行",
+        "行程安排",
+        "当地美食",
+        "路线规划",
+        "旅行预算",
+        "交通"
+      ],
+      "tags": [
+        "出行",
+        "预算",
+        "餐饮",
+        "行动计划"
+      ],
+      "related": [
+        "photography_composition",
+        "muse_life_skills_cn",
+        "home_cooking",
+        "translation_workflow"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "legacy_category": "Travel and local plans",
+      "path": "skills/travel_food_planning",
+      "sha256": "101ef06c176c7ad5a36efe123b1ba9c3851eac25b4d185149f0f2f59645c0a14"
     },
     {
       "name": "validate_user_run_config",
       "title": "Validate User Run Config",
       "description": "Validate a config, key binding or script file before the user runs it on their own machine, so duplicate bindings, native and mod key collisions and unverified mappings are caught before delivery.",
-      "category": "Work and knowledge",
-      "path": "skills/validate_user_run_config"
+      "category": "开发与 AI 工具",
+      "title_zh": "交付前核对脚本、配置与按键映射",
+      "description_zh": "从原配置或官方说明确认映射，扫描成品中的重复绑定和模组冲突，附上安装路径与恢复办法。",
+      "keywords_zh": [
+        "配置检查",
+        "脚本检查",
+        "按键冲突",
+        "重复绑定",
+        "配置文件",
+        "运行前检查",
+        "改错了怎么办",
+        "键位映射"
+      ],
+      "tags": [
+        "质量检查",
+        "备份恢复",
+        "脚本",
+        "游戏配置"
+      ],
+      "related": [
+        "key_binding_design",
+        "game_mod_troubleshooting",
+        "paired_pc_task_preflight",
+        "python_office_automation"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/validate_user_run_config",
+      "sha256": "61e36505f9f643694187e5deebf0fa14b96a6295dd189d0465f771b5b308ec63"
     },
     {
       "name": "video_music_brief",
       "title": "Video Background Music Brief",
       "description": "Turn a video topic into a scene first music brief with tempo, form and mix notes, so the soundtrack fits the voiceover instead of fighting it.",
-      "category": "Work and knowledge",
-      "path": "skills/video_music_brief"
+      "category": "视频制作",
+      "title_zh": "为视频写配乐需求单",
+      "description_zh": "从画面和情绪推导配乐速度、段落起伏和混音要求，给旁白留出清晰的声音空间。",
+      "keywords_zh": [
+        "背景音乐",
+        "配乐",
+        "BGM",
+        "音乐节奏",
+        "混音",
+        "人声太小",
+        "旁白",
+        "氛围"
+      ],
+      "tags": [
+        "视频剪辑",
+        "声音设计",
+        "内容创作"
+      ],
+      "related": [
+        "voiceover_storyboard",
+        "concat_video_editing",
+        "game_recording_workflow"
+      ],
+      "requires": [],
+      "difficulty": 1,
+      "minutes": 15,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/video_music_brief",
+      "sha256": "4616877f1a65500abe7e59fbb25ac2fbfce27ad4ea12f528d01d5dcfbb208fb4"
     },
     {
       "name": "video_packaging_growth",
       "title": "Video Packaging and Growth",
       "description": "Package a video title and thumbnail as one unit, triage comments, plan the week, rank niche outliers and read retention to find one fix.",
-      "category": "Work and knowledge",
-      "path": "skills/video_packaging_growth"
+      "category": "自媒体与增长",
+      "title_zh": "短视频标题封面与涨粉复盘",
+      "description_zh": "把标题和缩略图配成一组，结合评论和留存曲线找出优先改动，排出下一周的内容计划。",
+      "keywords_zh": [
+        "抖音短视频",
+        "涨粉",
+        "完播率",
+        "封面",
+        "标题",
+        "播放量低",
+        "留存率",
+        "没人看",
+        "点击率",
+        "账号诊断"
+      ],
+      "tags": [
+        "自媒体",
+        "数据分析",
+        "视觉设计",
+        "排期"
+      ],
+      "related": [
+        "cover_poster_design",
+        "video_script_hooks",
+        "douyin_video_teardown",
+        "social_publishing_browser_preflight"
+      ],
+      "requires": [
+        "personal_brand"
+      ],
+      "difficulty": 2,
+      "minutes": 30,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/video_packaging_growth",
+      "sha256": "05ee5df5ca5f69fa79a3a967e31d576daa60d54f9f0691116135c256b7cf491e"
     },
     {
       "name": "video_prompt",
       "title": "Video Prompt",
       "description": "Write a tight, model-aware motion prompt for AI video generation (Veo 3.1, Sora 2, Kling 3.0, Runway Gen-4, Luma, Pika, Hailuo, Wan, Seedance) for text-to-video, image-to-video, video-to-video, extend and multi-shot, with beat structure, camera vocabulary and audio blocks. Prompt-only by default; it does not generate the video itself.",
-      "category": "Work and knowledge",
-      "path": "skills/video_prompt"
+      "category": "视频制作",
+      "title_zh": "按模型写 AI 视频运镜提示词",
+      "description_zh": "先拆人物动作节拍，再按模型和生成模式写镜头运动与声音要求，交付可直接粘贴的提示词。",
+      "keywords_zh": [
+        "文生视频",
+        "图生视频",
+        "AI视频",
+        "运镜",
+        "提示词",
+        "镜头怎么动",
+        "视频续写",
+        "可灵",
+        "多镜头"
+      ],
+      "tags": [
+        "提示词",
+        "视频生成",
+        "分镜"
+      ],
+      "related": [
+        "prompt_engineering",
+        "voiceover_storyboard",
+        "ai_video_series_continuity",
+        "video_script_hooks"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 20,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/video_prompt",
+      "sha256": "769cc01295d240f4063fb22d5fc55f2092dfbff32346915ed1cf04b73f9b4459"
     },
     {
       "name": "video_script_hooks",
       "title": "Video Script Hooks",
       "description": "Write a short video script from a raw idea with five hooks off 21 formulas, scored, then the full spoken script with retention beats marked.",
-      "category": "Work and knowledge",
-      "path": "skills/video_script_hooks"
+      "category": "视频制作",
+      "title_zh": "短视频开场与口播脚本",
+      "description_zh": "从你的说话习惯出发，用不同公式写出五个开头并打分，再给逐字稿标出留人节点。",
+      "keywords_zh": [
+        "抖音短视频",
+        "开头怎么写",
+        "黄金三秒",
+        "钩子",
+        "口播稿",
+        "脚本",
+        "涨粉",
+        "短视频文案",
+        "留存"
+      ],
+      "tags": [
+        "口播",
+        "内容创作",
+        "自媒体",
+        "脚本"
+      ],
+      "related": [
+        "douyin_video_teardown",
+        "viral_video_deconstruction",
+        "voiceover_storyboard",
+        "video_packaging_growth"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/video_script_hooks",
+      "sha256": "84b99f184643edb9ab229a02f3fdcb0ba92b70825ea2793745aa4c2e94c40177"
     },
     {
       "name": "viral_video_deconstruction",
       "title": "Viral Video Deconstruction",
       "description": "Deconstruct a short video into a hook diagnosis, five axis score, storyboard and rewrite scripts.",
-      "category": "Work and knowledge",
-      "path": "skills/viral_video_deconstruction"
+      "category": "自媒体与增长",
+      "title_zh": "给爆款视频打分并重写分镜",
+      "description_zh": "逐镜记录开头三秒的画面、台词和屏幕文字，从五个维度诊断表现并给出改写脚本。",
+      "keywords_zh": [
+        "爆款视频",
+        "短视频拆解",
+        "为什么火",
+        "前三秒",
+        "分镜还原",
+        "仿拍",
+        "脚本改写",
+        "留人"
+      ],
+      "tags": [
+        "分镜",
+        "内容创作",
+        "竞品分析",
+        "脚本"
+      ],
+      "related": [
+        "douyin_video_teardown",
+        "video_script_hooks",
+        "voiceover_storyboard",
+        "short_form_trend_research"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/viral_video_deconstruction",
+      "sha256": "dc9a976e5e89248fc1b007710d1bc69ae8f9e3e2fa8b4077b10c7dca2910b91a"
     },
     {
       "name": "voiceover_storyboard",
       "title": "Voiceover Video Storyboard",
       "description": "Turn a narration script into a shot by shot storyboard with motion direction and timed subtitles, ready to render in an editor.",
-      "category": "Work and knowledge",
-      "path": "skills/voiceover_storyboard"
+      "category": "视频制作",
+      "title_zh": "把旁白稿拆成逐镜分镜表",
+      "description_zh": "以录好的旁白为时间基准，逐镜标明画面、动作和字幕，先确认首镜再核对整片。",
+      "keywords_zh": [
+        "分镜脚本",
+        "画面怎么配",
+        "解说视频",
+        "旁白",
+        "运镜",
+        "镜头表",
+        "时间轴",
+        "配音"
+      ],
+      "tags": [
+        "分镜",
+        "视频剪辑",
+        "字幕",
+        "脚本"
+      ],
+      "related": [
+        "chinese_subtitle_workflow",
+        "video_prompt",
+        "video_music_brief",
+        "concat_video_editing"
+      ],
+      "requires": [
+        "video_script_hooks"
+      ],
+      "difficulty": 2,
+      "minutes": 25,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/voiceover_storyboard",
+      "sha256": "7fcb9b43a859b0af33e02a9f9a0108c583f9b9944812f7a07d5b5134a1a867f6"
     },
     {
       "name": "web_scraping_scrapling",
       "title": "Web Scraping with Scrapling",
       "description": "Collect structured public web data for price checks, market research and trend tracking, using Muse tools first and Scrapling only as a reviewed script.",
-      "category": "Work and knowledge",
-      "path": "skills/web_scraping_scrapling"
+      "category": "开发与 AI 工具",
+      "title_zh": "从公开网页整理结构化数据",
+      "description_zh": "先明确要采集的页面和字段，保留来源与采集日期，重复任务再整理成可供审阅的采集脚本。",
+      "keywords_zh": [
+        "网页采集",
+        "爬虫",
+        "抓取数据",
+        "网页转表格",
+        "比价",
+        "市场调研",
+        "公开数据",
+        "Scrapling"
+      ],
+      "tags": [
+        "自动化",
+        "数据分析",
+        "脚本",
+        "趋势研究"
+      ],
+      "related": [
+        "python_office_automation",
+        "last30days_research",
+        "data_visualization"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/web_scraping_scrapling",
+      "sha256": "3db483ea966c0a37fed1bcfb3d963f3bb4fdc533c64748a5e077acb0b9f651ee"
     },
     {
       "name": "xiaohongshu_ops",
       "title": "Xiaohongshu Operations",
       "description": "Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice.",
-      "category": "Work and knowledge",
-      "path": "skills/xiaohongshu_ops"
+      "category": "自媒体与增长",
+      "title_zh": "小红书选题、笔记与评论运营",
+      "description_zh": "先确定账号人设与回复口吻，再拆解首页和对标笔记，产出选题、笔记草稿与评论回复。",
+      "keywords_zh": [
+        "小红书",
+        "种草笔记",
+        "小红书涨粉",
+        "爆文",
+        "写笔记",
+        "评论怎么回",
+        "种草文案",
+        "账号运营"
+      ],
+      "tags": [
+        "自媒体",
+        "营销",
+        "选题",
+        "内容创作"
+      ],
+      "related": [
+        "cover_poster_design",
+        "social_media_research",
+        "social_publishing_browser_preflight",
+        "personal_brand"
+      ],
+      "requires": [
+        "personal_brand"
+      ],
+      "difficulty": 2,
+      "minutes": 40,
+      "legacy_category": "Work and knowledge",
+      "path": "skills/xiaohongshu_ops",
+      "sha256": "a3bd40c6795db9ad4576db05d1de4f067fe58ca56e9549e849e66cfb5b9ab786"
     }
   ]
 }
