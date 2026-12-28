@@ -1,6 +1,6 @@
 # 技能质量报告
 
-共 68 个技能，平均覆盖 3.94 / 6 项，六项齐全 15 个。平均篇幅 3360 个非空白字符。高相似技能对 0 组，无入站引用的技能 0 个。
+共 69 个技能，平均覆盖 3.97 / 6 项，六项齐全 16 个。平均篇幅 3375 个非空白字符。高相似技能对 0 组，无入站引用的技能 1 个。
 
 ## 完整度判定
 
@@ -8,47 +8,49 @@
 
 | 项目 | 判定依据 | 命中数 |
 |---|---|---:|
-| 触发场景 | 适用情境、路由条件或触发句 | 27/68 |
-| 输入清单 | 输入、简报、澄清小节或明确的多项提问 | 41/68 |
-| 编号步骤 | 至少出现第 1、2 步或中文第一、第二阶段 | 20/68 |
-| 验证检查 | 核对、比对、验收或复测动作 | 64/68 |
-| 交付形态 | 明确的输出段落或交付文件、表格、简报等动作 | 49/68 |
-| 红线 | 禁止操作、限制、风险或停止条件 | 67/68 |
+| 触发场景 | 适用情境、路由条件或触发句 | 28/69 |
+| 输入清单 | 输入、简报、澄清小节或明确的多项提问 | 42/69 |
+| 编号步骤 | 至少出现第 1、2 步或中文第一、第二阶段 | 21/69 |
+| 验证检查 | 核对、比对、验收或复测动作 | 65/69 |
+| 交付形态 | 明确的输出段落或交付文件、表格、简报等动作 | 50/69 |
+| 红线 | 禁止操作、限制、风险或停止条件 | 68/69 |
 
 ## 分类均衡度
 
-各类平均 6.8 个，最少 3 个，最多 10 个。变异系数为 0.307（总体标准差除以均值，越接近 0 越均衡）。
+各类平均 6.9 个，最少 3 个，最多 10 个。变异系数为 0.320（总体标准差除以均值，越接近 0 越均衡）。
 
 | 分类 | 技能数 | 占比 |
 |---|---:|---:|
-| 视频制作 | 8 | 11.8% |
-| 自媒体与增长 | 10 | 14.7% |
-| 研究与写作 | 7 | 10.3% |
-| 学习与考试 | 5 | 7.4% |
-| 理财与消费 | 5 | 7.4% |
-| 健康与生活 | 6 | 8.8% |
-| 旅行与摄影 | 3 | 4.4% |
-| 游戏与硬件 | 9 | 13.2% |
-| 办公与职场 | 6 | 8.8% |
-| 开发与 AI 工具 | 9 | 13.2% |
+| 视频制作 | 8 | 11.6% |
+| 自媒体与增长 | 10 | 14.5% |
+| 研究与写作 | 7 | 10.1% |
+| 学习与考试 | 5 | 7.2% |
+| 理财与消费 | 5 | 7.2% |
+| 健康与生活 | 6 | 8.7% |
+| 旅行与摄影 | 3 | 4.3% |
+| 游戏与硬件 | 10 | 14.5% |
+| 办公与职场 | 6 | 8.7% |
+| 开发与 AI 工具 | 9 | 13.0% |
 
 ## 孤儿技能
 
-每个技能都至少被另一个技能的 related 或 requires 引用一次。
+没有其他技能通过 related 或 requires 指向下列技能。
+
+- [game_performance_benchmarking](../skills/game_performance_benchmarking/SKILL.md)
 
 ## 正文相似度
 
-对 2,278 对正文计算 TF-IDF 余弦相似度。去除来源导语、URL、通用连接器及尾部参考段，沿用检索分词，忽略单字符、纯数字和覆盖率 ≥ 80% 的词。词频用 1 + ln(tf)，逆文档频率用 1 + ln((N + 1)/(df + 1))，向量按 L2 归一化。
+对 2,346 对正文计算 TF-IDF 余弦相似度。去除来源导语、URL、通用连接器及尾部参考段，沿用检索分词，忽略单字符、纯数字和覆盖率 ≥ 80% 的词。词频用 1 + ln(tf)，逆文档频率用 1 + ln((N + 1)/(df + 1))，向量按 L2 归一化。
 
 相似度 ≥ 60% 的 0 对列为高相似项。下面列出最接近的五对，仅供对照。
 
 | 技能 A | 技能 B | 余弦相似度 |
 |---|---|---:|
-| [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 38.50% |
-| [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 37.07% |
-| [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | [social_media_research](../skills/social_media_research/SKILL.md) | 35.49% |
-| [game_mod_troubleshooting](../skills/game_mod_troubleshooting/SKILL.md) | [key_binding_design](../skills/key_binding_design/SKILL.md) | 34.61% |
-| [last30days_research](../skills/last30days_research/SKILL.md) | [social_media_research](../skills/social_media_research/SKILL.md) | 34.52% |
+| [game_performance_benchmarking](../skills/game_performance_benchmarking/SKILL.md) | [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | 44.04% |
+| [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 38.03% |
+| [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 37.24% |
+| [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | [social_media_research](../skills/social_media_research/SKILL.md) | 35.64% |
+| [game_mod_troubleshooting](../skills/game_mod_troubleshooting/SKILL.md) | [key_binding_design](../skills/key_binding_design/SKILL.md) | 34.73% |
 
 ## 优先改进的十个技能
 
@@ -121,7 +123,7 @@
 - **输入清单**　收集关键词、日期范围、目标账号和语言，只询问本机登录状态，不收集口令或令牌。
 - **编号步骤**　给检查 Grok 客户端、设备授权、限时段只读检索、打开原帖和标注证据编号，把空结果扩词放在检索步骤。
 
-## 完整度排名（68 个技能）
+## 完整度排名（69 个技能）
 
 按得分降序，同分按英文名倒序，末十项即上方改进清单。
 
@@ -136,62 +138,63 @@
 | 7 | 排查着色器卡顿与显存爆满 | [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | 6/6 | 4562 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 8 | 游戏存档备份、迁移与恢复 | [game_save_backup](../skills/game_save_backup/SKILL.md) | 6/6 | 1772 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 9 | 低掉帧游戏录屏与精彩片段剪辑 | [game_recording_workflow](../skills/game_recording_workflow/SKILL.md) | 6/6 | 3978 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 10 | 从日志定位游戏模组闪退 | [game_mod_troubleshooting](../skills/game_mod_troubleshooting/SKILL.md) | 6/6 | 2462 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 11 | 游戏启动器分支对比与隔离试用 | [game_launcher_fork_trial](../skills/game_launcher_fork_trial/SKILL.md) | 6/6 | 5413 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 12 | 英语口语定级与情景陪练 | [english_speaking_practice](../skills/english_speaking_practice/SKILL.md) | 6/6 | 3991 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 13 | 多段 AI 视频角色与剧情衔接 | [ai_video_series_continuity](../skills/ai_video_series_continuity/SKILL.md) | 6/6 | 4131 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 14 | AI 会员续费与重复订阅盘点 | [ai_subscription_audit](../skills/ai_subscription_audit/SKILL.md) | 6/6 | 1654 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 15 | 排查陌生登录和应用授权通知 | [account_security_notice_triage](../skills/account_security_notice_triage/SKILL.md) | 6/6 | 4048 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 16 | 按预算出装机清单并核对兼容性 | [pc_build_config](../skills/pc_build_config/SKILL.md) | 5/6 | 2393 | ✓ | ✓ | ✓ | ✓ | — | ✓ |
-| 17 | 开放世界游戏画质与帧率调优 | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 5/6 | 2190 | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| 18 | 核实免费 API 签到额度能否使用 | [free_api_credit_checkin](../skills/free_api_credit_checkin/SKILL.md) | 5/6 | 5541 | ✓ | — | ✓ | ✓ | ✓ | ✓ |
-| 19 | 制作可编辑的汇报与答辩 PPT | [dashi_ppt](../skills/dashi_ppt/SKILL.md) | 5/6 | 6870 | ✓ | ✓ | — | ✓ | ✓ | ✓ |
-| 20 | 短视频开场与口播脚本 | [video_script_hooks](../skills/video_script_hooks/SKILL.md) | 4/6 | 3842 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 21 | 按模型写 AI 视频运镜提示词 | [video_prompt](../skills/video_prompt/SKILL.md) | 4/6 | 11785 | — | — | ✓ | ✓ | ✓ | ✓ |
-| 22 | 为视频写配乐需求单 | [video_music_brief](../skills/video_music_brief/SKILL.md) | 4/6 | 2408 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 23 | 交付前核对脚本、配置与按键映射 | [validate_user_run_config](../skills/validate_user_run_config/SKILL.md) | 4/6 | 5278 | ✓ | ✓ | — | ✓ | — | ✓ |
-| 24 | 旅行路线与当地美食攻略 | [travel_food_planning](../skills/travel_food_planning/SKILL.md) | 4/6 | 2324 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 25 | 按岗位改简历与模拟面试 | [resume_interview](../skills/resume_interview/SKILL.md) | 4/6 | 4735 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 26 | 用微习惯和思维记录应对拖延与情绪 | [psychology_habits](../skills/psychology_habits/SKILL.md) | 4/6 | 2485 | ✓ | ✓ | — | ✓ | — | ✓ |
-| 27 | 从零起号与个人定位访谈 | [personal_brand](../skills/personal_brand/SKILL.md) | 4/6 | 3276 | — | — | ✓ | ✓ | ✓ | ✓ |
-| 28 | 知识型直播带货话术与排期 | [livestream_sales_kol](../skills/livestream_sales_kol/SKILL.md) | 4/6 | 3033 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 29 | 近三十天跨平台专题调研 | [last30days_research](../skills/last30days_research/SKILL.md) | 4/6 | 3368 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 30 | 把每日热点变成视频选题 | [hot_topic_briefing](../skills/hot_topic_briefing/SKILL.md) | 4/6 | 2704 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 31 | 全屋收纳规划与装修验收 | [home_organization](../skills/home_organization/SKILL.md) | 4/6 | 5321 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 32 | 用照片规划数字人口播 | [digital_human_video](../skills/digital_human_video/SKILL.md) | 4/6 | 2733 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 33 | 方案辩论与双盲审稿 | [debate_dual_review](../skills/debate_dual_review/SKILL.md) | 4/6 | 2607 | ✓ | — | — | ✓ | ✓ | ✓ |
-| 34 | 按读者问题选图并校对数据 | [data_visualization](../skills/data_visualization/SKILL.md) | 4/6 | 2299 | ✓ | ✓ | — | ✓ | — | ✓ |
-| 35 | 把书、课程和播客变成练习卡 | [content_distill](../skills/content_distill/SKILL.md) | 4/6 | 3513 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 36 | 用 Concat 剪竖屏短片 | [concat_video_editing](../skills/concat_video_editing/SKILL.md) | 4/6 | 3010 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 37 | A 股公司财报与估值研究 | [ashare_research](../skills/ashare_research/SKILL.md) | 4/6 | 2186 | — | ✓ | — | ✓ | ✓ | ✓ |
-| 38 | 小红书选题、笔记与评论运营 | [xiaohongshu_ops](../skills/xiaohongshu_ops/SKILL.md) | 3/6 | 3552 | — | — | — | ✓ | ✓ | ✓ |
-| 39 | 从公开网页整理结构化数据 | [web_scraping_scrapling](../skills/web_scraping_scrapling/SKILL.md) | 3/6 | 3007 | — | — | — | ✓ | ✓ | ✓ |
-| 40 | 把旁白稿拆成逐镜分镜表 | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 3/6 | 2754 | — | — | — | ✓ | ✓ | ✓ |
-| 41 | 短视频标题封面与涨粉复盘 | [video_packaging_growth](../skills/video_packaging_growth/SKILL.md) | 3/6 | 3359 | — | — | — | ✓ | ✓ | ✓ |
-| 42 | 中英论文、文档与字幕翻译 | [translation_workflow](../skills/translation_workflow/SKILL.md) | 3/6 | 4030 | — | — | — | ✓ | ✓ | ✓ |
-| 43 | 社媒发帖前核对账号与定稿 | [social_publishing_browser_preflight](../skills/social_publishing_browser_preflight/SKILL.md) | 3/6 | 1658 | ✓ | — | — | ✓ | — | ✓ |
-| 44 | 从社媒爆帖和评论找用户需求 | [social_media_research](../skills/social_media_research/SKILL.md) | 3/6 | 3569 | — | — | — | ✓ | ✓ | ✓ |
-| 45 | 把常用工作流写成 Agent 技能 | [skill_creator](../skills/skill_creator/SKILL.md) | 3/6 | 3466 | — | ✓ | — | ✓ | — | ✓ |
-| 46 | 追踪海外短视频流行趋势 | [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | 3/6 | 2225 | — | — | — | ✓ | ✓ | ✓ |
-| 47 | 用 Python 批量处理办公文件 | [python_office_automation](../skills/python_office_automation/SKILL.md) | 3/6 | 3730 | — | ✓ | — | ✓ | — | ✓ |
-| 48 | 演讲稿组织与计时彩排 | [public_speaking](../skills/public_speaking/SKILL.md) | 3/6 | 2701 | ✓ | — | — | ✓ | — | ✓ |
-| 49 | 用示例和失败案例改进提示词 | [prompt_engineering](../skills/prompt_engineering/SKILL.md) | 3/6 | 2918 | — | ✓ | — | ✓ | — | ✓ |
-| 50 | 基金与股票持仓提醒清单 | [price_alert_monitoring](../skills/price_alert_monitoring/SKILL.md) | 3/6 | 2105 | — | — | — | ✓ | ✓ | ✓ |
-| 51 | 从公开作品提炼人物思维方法 | [nuwa_thinking_distill](../skills/nuwa_thinking_distill/SKILL.md) | 3/6 | 2818 | — | ✓ | — | ✓ | — | ✓ |
-| 52 | 用 Muse 办理日常琐事 | [muse_life_skills_cn](../skills/muse_life_skills_cn/SKILL.md) | 3/6 | 3615 | — | ✓ | — | ✓ | — | ✓ |
-| 53 | 每月记账与净资产复盘 | [monthly_money_review](../skills/monthly_money_review/SKILL.md) | 3/6 | 2510 | — | — | — | ✓ | ✓ | ✓ |
-| 54 | 用间隔复习和主动回忆备考 | [memory_retrieval_learning](../skills/memory_retrieval_learning/SKILL.md) | 3/6 | 2383 | — | ✓ | — | ✓ | — | ✓ |
-| 55 | 给智能体循环设置停止条件 | [loop_engineering](../skills/loop_engineering/SKILL.md) | 3/6 | 2781 | ✓ | — | — | ✓ | — | ✓ |
-| 56 | 日常纠纷事实整理与合同初查 | [legal_basics](../skills/legal_basics/SKILL.md) | 3/6 | 2731 | — | — | — | ✓ | ✓ | ✓ |
-| 57 | 按人数和忌口安排一周家常菜 | [home_cooking](../skills/home_cooking/SKILL.md) | 3/6 | 4432 | — | ✓ | — | ✓ | — | ✓ |
-| 58 | 用睡眠和心率数据安排下一周 | [health_data_review](../skills/health_data_review/SKILL.md) | 3/6 | 2547 | — | — | — | ✓ | ✓ | ✓ |
-| 59 | 用 Grok 查找 X 上的原帖和反应 | [grok_x_search](../skills/grok_x_search/SKILL.md) | 3/6 | 2724 | — | — | — | ✓ | ✓ | ✓ |
-| 60 | 查找、筛选与安装 Agent 技能 | [find_skills](../skills/find_skills/SKILL.md) | 3/6 | 3477 | ✓ | — | — | ✓ | — | ✓ |
-| 61 | 逐条核查网传说法 | [fact_check_bs](../skills/fact_check_bs/SKILL.md) | 3/6 | 2824 | — | — | — | ✓ | ✓ | ✓ |
-| 62 | 成套图文封面与内页设计 | [cover_poster_design](../skills/cover_poster_design/SKILL.md) | 3/6 | 2289 | — | ✓ | — | ✓ | — | ✓ |
-| 63 | 给口播视频配中文字幕 | [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | 3/6 | 1858 | — | — | — | ✓ | ✓ | ✓ |
-| 64 | 给爆款视频打分并重写分镜 | [viral_video_deconstruction](../skills/viral_video_deconstruction/SKILL.md) | 2/6 | 2316 | — | — | — | — | ✓ | ✓ |
-| 65 | 从查资料到定稿的六步写作 | [human_first_writing](../skills/human_first_writing/SKILL.md) | 2/6 | 2509 | — | — | — | ✓ | — | ✓ |
-| 66 | 抖音短视频拆解与选题仿写 | [douyin_video_teardown](../skills/douyin_video_teardown/SKILL.md) | 2/6 | 2283 | — | — | — | — | ✓ | ✓ |
-| 67 | 旅行与街拍构图、用光和选片 | [photography_composition](../skills/photography_composition/SKILL.md) | 1/6 | 3387 | — | — | — | — | — | ✓ |
-| 68 | 从收支到应急金的个人理财规划 | [personal_finance_planning](../skills/personal_finance_planning/SKILL.md) | 1/6 | 3263 | — | — | — | — | — | ✓ |
+| 10 | 游戏性能基准测试与帧时间对比 | [game_performance_benchmarking](../skills/game_performance_benchmarking/SKILL.md) | 6/6 | 4397 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 11 | 从日志定位游戏模组闪退 | [game_mod_troubleshooting](../skills/game_mod_troubleshooting/SKILL.md) | 6/6 | 2462 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 12 | 游戏启动器分支对比与隔离试用 | [game_launcher_fork_trial](../skills/game_launcher_fork_trial/SKILL.md) | 6/6 | 5413 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 13 | 英语口语定级与情景陪练 | [english_speaking_practice](../skills/english_speaking_practice/SKILL.md) | 6/6 | 3991 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 14 | 多段 AI 视频角色与剧情衔接 | [ai_video_series_continuity](../skills/ai_video_series_continuity/SKILL.md) | 6/6 | 4131 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 15 | AI 会员续费与重复订阅盘点 | [ai_subscription_audit](../skills/ai_subscription_audit/SKILL.md) | 6/6 | 1654 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 16 | 排查陌生登录和应用授权通知 | [account_security_notice_triage](../skills/account_security_notice_triage/SKILL.md) | 6/6 | 4048 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 17 | 按预算出装机清单并核对兼容性 | [pc_build_config](../skills/pc_build_config/SKILL.md) | 5/6 | 2393 | ✓ | ✓ | ✓ | ✓ | — | ✓ |
+| 18 | 开放世界游戏画质与帧率调优 | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 5/6 | 2190 | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| 19 | 核实免费 API 签到额度能否使用 | [free_api_credit_checkin](../skills/free_api_credit_checkin/SKILL.md) | 5/6 | 5541 | ✓ | — | ✓ | ✓ | ✓ | ✓ |
+| 20 | 制作可编辑的汇报与答辩 PPT | [dashi_ppt](../skills/dashi_ppt/SKILL.md) | 5/6 | 6870 | ✓ | ✓ | — | ✓ | ✓ | ✓ |
+| 21 | 短视频开场与口播脚本 | [video_script_hooks](../skills/video_script_hooks/SKILL.md) | 4/6 | 3842 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 22 | 按模型写 AI 视频运镜提示词 | [video_prompt](../skills/video_prompt/SKILL.md) | 4/6 | 11785 | — | — | ✓ | ✓ | ✓ | ✓ |
+| 23 | 为视频写配乐需求单 | [video_music_brief](../skills/video_music_brief/SKILL.md) | 4/6 | 2408 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 24 | 交付前核对脚本、配置与按键映射 | [validate_user_run_config](../skills/validate_user_run_config/SKILL.md) | 4/6 | 5278 | ✓ | ✓ | — | ✓ | — | ✓ |
+| 25 | 旅行路线与当地美食攻略 | [travel_food_planning](../skills/travel_food_planning/SKILL.md) | 4/6 | 2324 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 26 | 按岗位改简历与模拟面试 | [resume_interview](../skills/resume_interview/SKILL.md) | 4/6 | 4735 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 27 | 用微习惯和思维记录应对拖延与情绪 | [psychology_habits](../skills/psychology_habits/SKILL.md) | 4/6 | 2485 | ✓ | ✓ | — | ✓ | — | ✓ |
+| 28 | 从零起号与个人定位访谈 | [personal_brand](../skills/personal_brand/SKILL.md) | 4/6 | 3276 | — | — | ✓ | ✓ | ✓ | ✓ |
+| 29 | 知识型直播带货话术与排期 | [livestream_sales_kol](../skills/livestream_sales_kol/SKILL.md) | 4/6 | 3033 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 30 | 近三十天跨平台专题调研 | [last30days_research](../skills/last30days_research/SKILL.md) | 4/6 | 3368 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 31 | 把每日热点变成视频选题 | [hot_topic_briefing](../skills/hot_topic_briefing/SKILL.md) | 4/6 | 2704 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 32 | 全屋收纳规划与装修验收 | [home_organization](../skills/home_organization/SKILL.md) | 4/6 | 5321 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 33 | 用照片规划数字人口播 | [digital_human_video](../skills/digital_human_video/SKILL.md) | 4/6 | 2733 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 34 | 方案辩论与双盲审稿 | [debate_dual_review](../skills/debate_dual_review/SKILL.md) | 4/6 | 2607 | ✓ | — | — | ✓ | ✓ | ✓ |
+| 35 | 按读者问题选图并校对数据 | [data_visualization](../skills/data_visualization/SKILL.md) | 4/6 | 2299 | ✓ | ✓ | — | ✓ | — | ✓ |
+| 36 | 把书、课程和播客变成练习卡 | [content_distill](../skills/content_distill/SKILL.md) | 4/6 | 3513 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 37 | 用 Concat 剪竖屏短片 | [concat_video_editing](../skills/concat_video_editing/SKILL.md) | 4/6 | 3010 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 38 | A 股公司财报与估值研究 | [ashare_research](../skills/ashare_research/SKILL.md) | 4/6 | 2186 | — | ✓ | — | ✓ | ✓ | ✓ |
+| 39 | 小红书选题、笔记与评论运营 | [xiaohongshu_ops](../skills/xiaohongshu_ops/SKILL.md) | 3/6 | 3552 | — | — | — | ✓ | ✓ | ✓ |
+| 40 | 从公开网页整理结构化数据 | [web_scraping_scrapling](../skills/web_scraping_scrapling/SKILL.md) | 3/6 | 3007 | — | — | — | ✓ | ✓ | ✓ |
+| 41 | 把旁白稿拆成逐镜分镜表 | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 3/6 | 2754 | — | — | — | ✓ | ✓ | ✓ |
+| 42 | 短视频标题封面与涨粉复盘 | [video_packaging_growth](../skills/video_packaging_growth/SKILL.md) | 3/6 | 3359 | — | — | — | ✓ | ✓ | ✓ |
+| 43 | 中英论文、文档与字幕翻译 | [translation_workflow](../skills/translation_workflow/SKILL.md) | 3/6 | 4030 | — | — | — | ✓ | ✓ | ✓ |
+| 44 | 社媒发帖前核对账号与定稿 | [social_publishing_browser_preflight](../skills/social_publishing_browser_preflight/SKILL.md) | 3/6 | 1658 | ✓ | — | — | ✓ | — | ✓ |
+| 45 | 从社媒爆帖和评论找用户需求 | [social_media_research](../skills/social_media_research/SKILL.md) | 3/6 | 3569 | — | — | — | ✓ | ✓ | ✓ |
+| 46 | 把常用工作流写成 Agent 技能 | [skill_creator](../skills/skill_creator/SKILL.md) | 3/6 | 3466 | — | ✓ | — | ✓ | — | ✓ |
+| 47 | 追踪海外短视频流行趋势 | [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | 3/6 | 2225 | — | — | — | ✓ | ✓ | ✓ |
+| 48 | 用 Python 批量处理办公文件 | [python_office_automation](../skills/python_office_automation/SKILL.md) | 3/6 | 3730 | — | ✓ | — | ✓ | — | ✓ |
+| 49 | 演讲稿组织与计时彩排 | [public_speaking](../skills/public_speaking/SKILL.md) | 3/6 | 2701 | ✓ | — | — | ✓ | — | ✓ |
+| 50 | 用示例和失败案例改进提示词 | [prompt_engineering](../skills/prompt_engineering/SKILL.md) | 3/6 | 2918 | — | ✓ | — | ✓ | — | ✓ |
+| 51 | 基金与股票持仓提醒清单 | [price_alert_monitoring](../skills/price_alert_monitoring/SKILL.md) | 3/6 | 2105 | — | — | — | ✓ | ✓ | ✓ |
+| 52 | 从公开作品提炼人物思维方法 | [nuwa_thinking_distill](../skills/nuwa_thinking_distill/SKILL.md) | 3/6 | 2818 | — | ✓ | — | ✓ | — | ✓ |
+| 53 | 用 Muse 办理日常琐事 | [muse_life_skills_cn](../skills/muse_life_skills_cn/SKILL.md) | 3/6 | 3615 | — | ✓ | — | ✓ | — | ✓ |
+| 54 | 每月记账与净资产复盘 | [monthly_money_review](../skills/monthly_money_review/SKILL.md) | 3/6 | 2510 | — | — | — | ✓ | ✓ | ✓ |
+| 55 | 用间隔复习和主动回忆备考 | [memory_retrieval_learning](../skills/memory_retrieval_learning/SKILL.md) | 3/6 | 2383 | — | ✓ | — | ✓ | — | ✓ |
+| 56 | 给智能体循环设置停止条件 | [loop_engineering](../skills/loop_engineering/SKILL.md) | 3/6 | 2781 | ✓ | — | — | ✓ | — | ✓ |
+| 57 | 日常纠纷事实整理与合同初查 | [legal_basics](../skills/legal_basics/SKILL.md) | 3/6 | 2731 | — | — | — | ✓ | ✓ | ✓ |
+| 58 | 按人数和忌口安排一周家常菜 | [home_cooking](../skills/home_cooking/SKILL.md) | 3/6 | 4432 | — | ✓ | — | ✓ | — | ✓ |
+| 59 | 用睡眠和心率数据安排下一周 | [health_data_review](../skills/health_data_review/SKILL.md) | 3/6 | 2547 | — | — | — | ✓ | ✓ | ✓ |
+| 60 | 用 Grok 查找 X 上的原帖和反应 | [grok_x_search](../skills/grok_x_search/SKILL.md) | 3/6 | 2724 | — | — | — | ✓ | ✓ | ✓ |
+| 61 | 查找、筛选与安装 Agent 技能 | [find_skills](../skills/find_skills/SKILL.md) | 3/6 | 3477 | ✓ | — | — | ✓ | — | ✓ |
+| 62 | 逐条核查网传说法 | [fact_check_bs](../skills/fact_check_bs/SKILL.md) | 3/6 | 2824 | — | — | — | ✓ | ✓ | ✓ |
+| 63 | 成套图文封面与内页设计 | [cover_poster_design](../skills/cover_poster_design/SKILL.md) | 3/6 | 2289 | — | ✓ | — | ✓ | — | ✓ |
+| 64 | 给口播视频配中文字幕 | [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | 3/6 | 1858 | — | — | — | ✓ | ✓ | ✓ |
+| 65 | 给爆款视频打分并重写分镜 | [viral_video_deconstruction](../skills/viral_video_deconstruction/SKILL.md) | 2/6 | 2316 | — | — | — | — | ✓ | ✓ |
+| 66 | 从查资料到定稿的六步写作 | [human_first_writing](../skills/human_first_writing/SKILL.md) | 2/6 | 2509 | — | — | — | ✓ | — | ✓ |
+| 67 | 抖音短视频拆解与选题仿写 | [douyin_video_teardown](../skills/douyin_video_teardown/SKILL.md) | 2/6 | 2283 | — | — | — | — | ✓ | ✓ |
+| 68 | 旅行与街拍构图、用光和选片 | [photography_composition](../skills/photography_composition/SKILL.md) | 1/6 | 3387 | — | — | — | — | — | ✓ |
+| 69 | 从收支到应急金的个人理财规划 | [personal_finance_planning](../skills/personal_finance_planning/SKILL.md) | 1/6 | 3263 | — | — | — | — | — | ✓ |
