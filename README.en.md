@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Quick start](docs/getting-started.md) · [Quality report](docs/quality-report.md) · [License](LICENSE)
 
-An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->69<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
+An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->70<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
 
 ## What's new in 2.0
 
@@ -59,7 +59,7 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Viral Video Deconstruction](skills/viral_video_deconstruction/SKILL.md) | Deconstruct a short video into a hook diagnosis, five axis score, storyboard and rewrite scripts. |
 | [Xiaohongshu Operations](skills/xiaohongshu_ops/SKILL.md) | Analyse the Xiaohongshu home feed and an account, generate publishable topic ideas, replicate viral notes and run comment replies in the account voice. |
 
-### Research and writing (7)
+### Research and writing (8)
 
 | Skill | Description |
 |---|---|
@@ -69,6 +69,7 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Human First Writing](skills/human_first_writing/SKILL.md) | Write with a six role workflow that researches, drafts, edits and fact checks in order, in a concrete human voice. |
 | [Last 30 Days Research](skills/last30days_research/SKILL.md) | Research any topic across the last 30 days from many social and news sources, scored by real engagement, and synthesized into a cited brief. |
 | [Nuwa Thinking Distill](skills/nuwa_thinking_distill/SKILL.md) | Distill a real person's thinking from their public works into five layers, then use that lens to analyze a decision or explain a topic. |
+| [Survey Data Analysis](skills/survey_data_analysis/SKILL.md) | Clean questionnaire responses against a codebook, check reliability and validity per dimension, then run group, correlation and regression analyses with assumptions and effect sizes reported. |
 | [Survey Questionnaire Design and Pretest](skills/survey_questionnaire_pretest/SKILL.md) | Design and pretest a research questionnaire: map items to constructs, catch leading and double-barrelled wording, pilot with real respondents, and fix flaws before formal collection. |
 
 ### Learning and exams (5)

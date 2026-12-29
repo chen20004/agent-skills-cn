@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "2.0.0",
-  "skill_count": 69,
+  "skill_count": 70,
   "categories": {
     "视频制作": "Video production",
     "自媒体与增长": "Social media and audience growth",
@@ -2115,6 +2115,42 @@
       "legacy_category": "Work and knowledge",
       "path": "skills/source_bound_exam_review",
       "sha256": "ab5c4e761aac47d455ecd1e11ab28fffad94072c439f904b37324e428be14479"
+    },
+    {
+      "name": "survey_data_analysis",
+      "title": "Survey Data Analysis",
+      "description": "Clean questionnaire responses against a codebook, check reliability and validity per dimension, then run group, correlation and regression analyses with assumptions and effect sizes reported.",
+      "category": "研究与写作",
+      "title_zh": "问卷数据清洗、信效度与回归分析",
+      "description_zh": "先按编码表清洗答卷并写明剔除规则，再逐维度查信效度，最后做差异、相关与回归并报告效应量。",
+      "keywords_zh": [
+        "问卷分析",
+        "信度",
+        "效度",
+        "克隆巴赫系数",
+        "KMO",
+        "因子分析",
+        "回归分析",
+        "毕业论文数据",
+        "答卷清洗"
+      ],
+      "tags": [
+        "数据分析",
+        "研究方法",
+        "写作",
+        "决策"
+      ],
+      "related": [
+        "survey_questionnaire_pretest",
+        "data_visualization",
+        "human_first_writing",
+        "python_office_automation"
+      ],
+      "requires": [],
+      "difficulty": 3,
+      "minutes": 90,
+      "path": "skills/survey_data_analysis",
+      "sha256": "511c36e6b08f72795e79a217e1a0df3484c2a7d391da7a2aed6ae8643c04bca8"
     },
     {
       "name": "survey_questionnaire_pretest",
