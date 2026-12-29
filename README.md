@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->69<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
+面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->70<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
 
 ## 2.0 功能亮点
 
@@ -61,7 +61,7 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [给爆款视频打分并重写分镜](skills/viral_video_deconstruction/SKILL.md) | 逐镜记录开头三秒的画面、台词和屏幕文字，从五个维度诊断表现并给出改写脚本。 |
 | [小红书选题、笔记与评论运营](skills/xiaohongshu_ops/SKILL.md) | 先确定账号人设与回复口吻，再拆解首页和对标笔记，产出选题、笔记草稿与评论回复。 |
 
-### 研究与写作 (7)
+### 研究与写作 (8)
 
 | 技能 | 说明 |
 |---|---|
@@ -71,6 +71,7 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [从查资料到定稿的六步写作](skills/human_first_writing/SKILL.md) | 将策划、调研、起草、编辑和核查分给六个角色，依据事实表改掉空话并保留作者口吻。 |
 | [近三十天跨平台专题调研](skills/last30days_research/SKILL.md) | 限定最近三十天的时间窗，按真实互动量筛选新闻和社媒讨论，整理一份带出处的研究简报。 |
 | [从公开作品提炼人物思维方法](skills/nuwa_thinking_distill/SKILL.md) | 从书籍、访谈和演讲中提取五层思考框架，用它分析指定问题，并区分原话与推断。 |
+| [问卷数据清洗、信效度与回归分析](skills/survey_data_analysis/SKILL.md) | 先按编码表清洗答卷并写明剔除规则，再逐维度查信效度，最后做差异、相关与回归并报告效应量。 |
 | [论文问卷设计与小样本预测试](skills/survey_questionnaire_pretest/SKILL.md) | 逐题对齐研究维度，拆分诱导或一题多问的表述，再用访谈和试填结果决定哪些题要改。 |
 
 ### 学习与考试 (5)
