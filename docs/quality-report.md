@@ -1,6 +1,6 @@
 # 技能质量报告
 
-共 70 个技能，平均覆盖 4.00 / 6 项，六项齐全 17 个。平均篇幅 3417 个非空白字符。高相似技能对 0 组，无入站引用的技能 2 个。
+共 70 个技能，平均覆盖 4.00 / 6 项，六项齐全 17 个。平均篇幅 3430 个非空白字符。高相似技能对 0 组，无入站引用的技能 2 个。
 
 ## 完整度判定
 
@@ -47,11 +47,11 @@
 
 | 技能 A | 技能 B | 余弦相似度 |
 |---|---|---:|
-| [game_performance_benchmarking](../skills/game_performance_benchmarking/SKILL.md) | [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | 43.98% |
-| [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 37.90% |
-| [survey_data_analysis](../skills/survey_data_analysis/SKILL.md) | [survey_questionnaire_pretest](../skills/survey_questionnaire_pretest/SKILL.md) | 37.35% |
-| [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 36.72% |
-| [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | [social_media_research](../skills/social_media_research/SKILL.md) | 35.77% |
+| [game_performance_benchmarking](../skills/game_performance_benchmarking/SKILL.md) | [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | 43.99% |
+| [game_shader_cache_tuning](../skills/game_shader_cache_tuning/SKILL.md) | [open_world_graphics_tuning](../skills/open_world_graphics_tuning/SKILL.md) | 37.92% |
+| [chinese_subtitle_workflow](../skills/chinese_subtitle_workflow/SKILL.md) | [voiceover_storyboard](../skills/voiceover_storyboard/SKILL.md) | 36.70% |
+| [survey_data_analysis](../skills/survey_data_analysis/SKILL.md) | [survey_questionnaire_pretest](../skills/survey_questionnaire_pretest/SKILL.md) | 36.67% |
+| [short_form_trend_research](../skills/short_form_trend_research/SKILL.md) | [social_media_research](../skills/social_media_research/SKILL.md) | 35.71% |
 
 ## 优先改进的十个技能
 
@@ -131,7 +131,7 @@
 | 序号 | 技能 | 英文名 | 分数 | 字符 | 触发场景 | 输入清单 | 编号步骤 | 验证检查 | 交付形态 | 红线 |
 |---:|---|---|---:|---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | 论文问卷设计与小样本预测试 | [survey_questionnaire_pretest](../skills/survey_questionnaire_pretest/SKILL.md) | 6/6 | 4702 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 2 | 问卷数据清洗、信效度与回归分析 | [survey_data_analysis](../skills/survey_data_analysis/SKILL.md) | 6/6 | 6333 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 2 | 问卷数据清洗、信效度与回归分析 | [survey_data_analysis](../skills/survey_data_analysis/SKILL.md) | 6/6 | 7254 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 3 | 按课件和样卷整理期末考点 | [source_bound_exam_review](../skills/source_bound_exam_review/SKILL.md) | 6/6 | 4406 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 4 | 摄影比赛选片与投稿核对 | [photo_contest_submission](../skills/photo_contest_submission/SKILL.md) | 6/6 | 3636 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 5 | 电脑过热降频与风扇调校 | [pc_thermal_tuning](../skills/pc_thermal_tuning/SKILL.md) | 6/6 | 1649 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
