@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### 问卷分析引擎
+
+- 新增 `tools/survey_analyze.py`，`survey_data_analysis` 技能的可执行实现：纯标准库读问卷 CSV（UTF-8/GB18030）与 JSON 编码表，按预写规则清洗并逐条给出剔除理由（缺失选项不按中间分、反向题编码），逐维度 Cronbach's α、KMO/Bartlett/探索性因子分析（样本不足降级明说）、Pearson/Spearman 相关、OLS 回归含 VIF 与残差粗检、Welch t/ANOVA 分组差异，输出三线表中文 HTML 报告与全部结果表 CSV，每个分析报告实际样本量。配套 `docs/survey-analysis.md` 与已知真值单元测试，技能总数保持 70。
+
 ### 技能平台 2.0
 
 - 为 68 个技能补齐双语元数据、标签、难度、预计耗时、相关技能与前置关系，重组为十类，旧分类查询保留原成员。

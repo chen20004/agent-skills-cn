@@ -117,6 +117,28 @@ but it is labelled as simulation and never enters the reported results.
 - Presenting simulated or pilot responses mixed into the real dataset
   to reach a rounder sample size
 
+## Executable implementation
+
+This repository ships the workflow as a runnable engine:
+`tools/survey_analyze.py` (Python standard library only, offline). It
+reads a survey export CSV (UTF-8 or GB18030) plus a JSON codebook
+config — dimension-to-item mapping, scale labels, reverse items,
+missing-option labels such as "无法判断", group variables and the
+regression model — and writes the cleaned dataset, a per-response
+cleaning log, every result table as CSV, and a single-file Chinese
+HTML report with three-line tables, interpretation sentences, methods
+and limitations. Cleaning rules, per-dimension reliability, KMO /
+Bartlett / exploratory factor analysis with sample-size degradation,
+correlations with confidence intervals, OLS regression with VIF and
+residual checks, and Welch t / ANOVA group differences with effect
+sizes are all implemented from scratch, and every analysis reports
+its actual n. See `docs/survey-analysis.md` for the full config
+example and output list:
+
+```bash
+python3 tools/survey_analyze.py data.csv --config config.json --out report/
+```
+
 ## Deliverable
 
 A reproducible analysis pack: the untouched raw export, the codebook,

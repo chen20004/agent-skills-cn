@@ -2150,7 +2150,7 @@
       "difficulty": 3,
       "minutes": 90,
       "path": "skills/survey_data_analysis",
-      "sha256": "511c36e6b08f72795e79a217e1a0df3484c2a7d391da7a2aed6ae8643c04bca8"
+      "sha256": "f1afd9182d49cd06123b57381413dcde977fd2811766f11d9355076b3493d2c1"
     },
     {
       "name": "survey_questionnaire_pretest",
