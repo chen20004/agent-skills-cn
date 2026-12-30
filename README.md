@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->70<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
+面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->71<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
 
 ## 2.0 功能亮点
 
@@ -113,12 +113,13 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [旅行与街拍构图、用光和选片](skills/photography_composition/SKILL.md) | 从主体与杂物入手，按现场光线和焦段安排拍摄，给出人像、街景或美食照片的取舍与修改建议。 |
 | [旅行路线与当地美食攻略](skills/travel_food_planning/SKILL.md) | 结合出行日期、预算和忌口，把交通、景点、美食和备选地点排进逐日行程表。 |
 
-### 游戏与硬件 (10)
+### 游戏与硬件 (11)
 
 | 技能 | 说明 |
 |---|---|
 | [游戏启动器分支对比与隔离试用](skills/game_launcher_fork_trial/SKILL.md) | 先备份存档、核对版本来源与文件哈希，再在独立目录同场景测帧时间和显存，判断是否切换。 |
 | [从日志定位游戏模组闪退](skills/game_mod_troubleshooting/SKILL.md) | 读崩溃日志和生效配置，逐一排查按键冲突、缓存与显存，在原来出错的场景验证修复。 |
+| [游戏联机延迟与丢包排查](skills/game_network_latency_triage/SKILL.md) | 先分清卡顿来自本地无线、宽带、服务器还是帧率，用带时间戳的延迟、抖动和丢包测量定位后再改设置。 |
 | [游戏性能基准测试与帧时间对比](skills/game_performance_benchmarking/SKILL.md) | 固定路线先热身再测帧时间，用 1% low 和多次中位数对比驱动、启动器或画质设置，结论可复现。 |
 | [低掉帧游戏录屏与精彩片段剪辑](skills/game_recording_workflow/SKILL.md) | 按显卡挑编码器，分轨录音并设置回放缓冲，用一分钟压力场景估算掉帧和磁盘用量再裁竖屏。 |
 | [游戏存档备份、迁移与恢复](skills/game_save_backup/SKILL.md) | 找全本地存档并校验副本，先处理云同步冲突，再用空槽恢复并进游戏核实进度。 |

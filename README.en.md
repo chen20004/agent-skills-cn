@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Quick start](docs/getting-started.md) · [Quality report](docs/quality-report.md) · [License](LICENSE)
 
-An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->70<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
+An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->71<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
 
 ## What's new in 2.0
 
@@ -111,12 +111,13 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Photography Composition](skills/photography_composition/SKILL.md) | Plan a shot, critique a photo and direct edits with first principles composition, light, lens and curation rules for portrait, travel, street and food photography. |
 | [Travel and Food Planning](skills/travel_food_planning/SKILL.md) | Plan a trip with a day by day itinerary, a local food guide, safety notes and a budget, researched across five areas in parallel. |
 
-### Gaming and hardware (10)
+### Gaming and hardware (11)
 
 | Skill | Description |
 |---|---|
 | [Game Launcher Fork Trial](skills/game_launcher_fork_trial/SKILL.md) | Evaluate a community fork or new launcher build without risking a working install: verify provenance and hashes, trial in a separate folder, back up saves, and keep a tested rollback. |
 | [Game Mod Troubleshooting](skills/game_mod_troubleshooting/SKILL.md) | Diagnose modded PC game crashes, shader stalls and broken key bindings from logs and configs, fixing one variable at a time with backups. |
+| [Game Network Latency Triage](skills/game_network_latency_triage/SKILL.md) | Separate local Wi-Fi, ISP, server and frame-rate causes of online-game lag with timed ping, jitter and packet-loss measurements before changing any settings. |
 | [Game Performance Benchmarking](skills/game_performance_benchmarking/SKILL.md) | Run a reproducible frame-time comparison between drivers, launchers, presets or hardware: fixed route, warm-up run, 1% lows and medians, so the verdict survives rerunning. |
 | [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
 | [Game Save Backup and Migration](skills/game_save_backup/SKILL.md) | Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game. |
