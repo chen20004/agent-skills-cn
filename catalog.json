@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "2.0.0",
-  "skill_count": 70,
+  "skill_count": 71,
   "categories": {
     "视频制作": "Video production",
     "自媒体与增长": "Social media and audience growth",
@@ -770,6 +770,41 @@
       "legacy_category": "Work and knowledge",
       "path": "skills/game_mod_troubleshooting",
       "sha256": "98d4d795b5e1125065ffb9f5abc0d54296a7ba9caadb28c033022ebc1620e7de"
+    },
+    {
+      "name": "game_network_latency_triage",
+      "title": "Game Network Latency Triage",
+      "description": "Separate local Wi-Fi, ISP, server and frame-rate causes of online-game lag with timed ping, jitter and packet-loss measurements before changing any settings.",
+      "category": "游戏与硬件",
+      "title_zh": "游戏联机延迟与丢包排查",
+      "description_zh": "先分清卡顿来自本地无线、宽带、服务器还是帧率，用带时间戳的延迟、抖动和丢包测量定位后再改设置。",
+      "keywords_zh": [
+        "游戏延迟高",
+        "ping高",
+        "丢包",
+        "联机卡顿",
+        "橡皮筋回弹",
+        "NAT类型",
+        "加速器没用",
+        "网络抖动"
+      ],
+      "tags": [
+        "故障排查",
+        "性能优化",
+        "数据分析",
+        "决策"
+      ],
+      "related": [
+        "game_performance_benchmarking",
+        "open_world_graphics_tuning",
+        "game_mod_troubleshooting",
+        "pc_thermal_tuning"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 35,
+      "path": "skills/game_network_latency_triage",
+      "sha256": "667564804bd4d0d8c6aafc8da0cfd475f9b2e6b3c89ec6073c5efd7a6221e1d1"
     },
     {
       "name": "game_performance_benchmarking",
