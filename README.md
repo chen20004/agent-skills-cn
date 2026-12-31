@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->71<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
+面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->72<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
 
 ## 2.0 功能亮点
 
@@ -113,7 +113,7 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [旅行与街拍构图、用光和选片](skills/photography_composition/SKILL.md) | 从主体与杂物入手，按现场光线和焦段安排拍摄，给出人像、街景或美食照片的取舍与修改建议。 |
 | [旅行路线与当地美食攻略](skills/travel_food_planning/SKILL.md) | 结合出行日期、预算和忌口，把交通、景点、美食和备选地点排进逐日行程表。 |
 
-### 游戏与硬件 (11)
+### 游戏与硬件 (12)
 
 | 技能 | 说明 |
 |---|---|
@@ -124,6 +124,7 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [低掉帧游戏录屏与精彩片段剪辑](skills/game_recording_workflow/SKILL.md) | 按显卡挑编码器，分轨录音并设置回放缓冲，用一分钟压力场景估算掉帧和磁盘用量再裁竖屏。 |
 | [游戏存档备份、迁移与恢复](skills/game_save_backup/SKILL.md) | 找全本地存档并校验副本，先处理云同步冲突，再用空槽恢复并进游戏核实进度。 |
 | [排查着色器卡顿与显存爆满](skills/game_shader_cache_tuning/SKILL.md) | 在同一路线比较帧时间和低帧表现，分清编译卡顿、显存不足与算力瓶颈，再决定是否重建缓存。 |
+| [显卡驱动更新与回滚决策](skills/gpu_driver_update_rollback/SKILL.md) | 先记录能用的驱动版本并写明更新理由，再从官方渠道安装、用同一场景复测，出现退化就按预备路径回滚。 |
 | [规划游戏键位并排除冲突](skills/key_binding_design/SKILL.md) | 按步行、驾驶等场景列出动作和常用按键，扫描重复绑定，备份配置后逐项在游戏里验证。 |
 | [开放世界游戏画质与帧率调优](skills/open_world_graphics_tuning/SKILL.md) | 固定一条驾驶路线，按分辨率和显存预算逐组调整人群、超分与光追，记录稳定帧率的设置。 |
 | [按预算出装机清单并核对兼容性](skills/pc_build_config/SKILL.md) | 根据用途选齐处理器、显卡和其余配件，逐件核价并核对接口、机箱空间和供电。 |

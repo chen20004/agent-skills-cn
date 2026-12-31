@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "2.0.0",
-  "skill_count": 71,
+  "skill_count": 72,
   "categories": {
     "视频制作": "Video production",
     "自媒体与增长": "Social media and audience growth",
@@ -947,6 +947,41 @@
       "legacy_category": "Work and knowledge",
       "path": "skills/game_shader_cache_tuning",
       "sha256": "a1e0031120a2d89110c4599b73a1d21ec544893747c9eb6579da26ce55e53eca"
+    },
+    {
+      "name": "gpu_driver_update_rollback",
+      "title": "GPU Driver Update and Rollback",
+      "description": "Decide whether a GPU driver update is worth it, record the working version first, install from the official source, verify with the same test scene, and roll back cleanly if it regresses.",
+      "category": "游戏与硬件",
+      "title_zh": "显卡驱动更新与回滚决策",
+      "description_zh": "先记录能用的驱动版本并写明更新理由，再从官方渠道安装、用同一场景复测，出现退化就按预备路径回滚。",
+      "keywords_zh": [
+        "显卡驱动要不要更新",
+        "驱动更新后掉帧",
+        "驱动回滚",
+        "干净安装驱动",
+        "稳定版驱动",
+        "驱动崩溃",
+        "黑屏驱动",
+        "旧驱动下载"
+      ],
+      "tags": [
+        "故障排查",
+        "性能优化",
+        "决策",
+        "风险控制"
+      ],
+      "related": [
+        "game_performance_benchmarking",
+        "game_shader_cache_tuning",
+        "open_world_graphics_tuning",
+        "pc_thermal_tuning"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 40,
+      "path": "skills/gpu_driver_update_rollback",
+      "sha256": "c5f41ee3fece1dc7fbf1c8d99cb2cbff03049de60377c0b9c5c2eb51ce13bde9"
     },
     {
       "name": "grok_x_search",

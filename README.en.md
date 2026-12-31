@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Quick start](docs/getting-started.md) · [Quality report](docs/quality-report.md) · [License](LICENSE)
 
-An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->71<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
+An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->72<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
 
 ## What's new in 2.0
 
@@ -111,7 +111,7 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Photography Composition](skills/photography_composition/SKILL.md) | Plan a shot, critique a photo and direct edits with first principles composition, light, lens and curation rules for portrait, travel, street and food photography. |
 | [Travel and Food Planning](skills/travel_food_planning/SKILL.md) | Plan a trip with a day by day itinerary, a local food guide, safety notes and a budget, researched across five areas in parallel. |
 
-### Gaming and hardware (11)
+### Gaming and hardware (12)
 
 | Skill | Description |
 |---|---|
@@ -122,6 +122,7 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Game Recording and Short Clip Workflow](skills/game_recording_workflow/SKILL.md) | Record PC gameplay without tanking FPS: pick encoder and bitrate by GPU, separate audio tracks, use a replay buffer, and cut vertical short clips with checks. |
 | [Game Save Backup and Migration](skills/game_save_backup/SKILL.md) | Back up, move and restore PC game saves safely: find every save location, copy with checksums, resolve cloud conflicts and verify in game. |
 | [Game Shader Cache and VRAM Tuning](skills/game_shader_cache_tuning/SKILL.md) | Fix PC game shader-compilation stutter and VRAM pressure: measure frame times first, rebuild caches cleanly after driver or game updates, and budget texture and ray-tracing settings against real VRAM. |
+| [GPU Driver Update and Rollback](skills/gpu_driver_update_rollback/SKILL.md) | Decide whether a GPU driver update is worth it, record the working version first, install from the official source, verify with the same test scene, and roll back cleanly if it regresses. |
 | [Key Binding Design](skills/key_binding_design/SKILL.md) | Design conflict-free PC game key bindings: map every action, scan for duplicate keys across contexts, and verify in game before delivery. |
 | [Open World Graphics Tuning](skills/open_world_graphics_tuning/SKILL.md) | Tune an open-world PC game for stable FPS at the player's resolution, budgeting VRAM and testing one setting group at a time on a repeatable route. |
 | [PC Build Config](skills/pc_build_config/SKILL.md) | Build a complete PC parts list from a budget and purpose, with compatibility checks and prices verified against current sources. |
