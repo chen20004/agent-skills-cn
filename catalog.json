@@ -1,7 +1,7 @@
 {
   "name": "agent-skills-cn",
   "version": "2.0.0",
-  "skill_count": 72,
+  "skill_count": 73,
   "categories": {
     "视频制作": "Video production",
     "自媒体与增长": "Social media and audience growth",
@@ -125,6 +125,40 @@
       "legacy_category": "Work and knowledge",
       "path": "skills/account_security_notice_triage",
       "sha256": "1fab6df6389a5010db0514a20a41d99ef066b9f6c73c1642c80b7ad2b54e2e56"
+    },
+    {
+      "name": "ai_model_entitlement_check",
+      "title": "AI Model Entitlement Check",
+      "description": "Verify region, plan channel, billing route, quota and verification gates before recommending or paying for an AI model, and state what a relay test can and cannot prove.",
+      "category": "开发与 AI 工具",
+      "title_zh": "AI 模型权益核查",
+      "description_zh": "订阅或启用 AI 模型前先核地区、套餐渠道、计费路径、额度与验证门槛，分清能选到模型和真正有权益。",
+      "keywords_zh": [
+        "AI订阅值不值得买",
+        "模型地区不支持",
+        "套餐权益核查",
+        "额度怎么算",
+        "学生优惠资格",
+        "中转站模型真假",
+        "升级会不会丢免费额度"
+      ],
+      "tags": [
+        "决策",
+        "风险控制",
+        "账号安全",
+        "成本核查"
+      ],
+      "related": [
+        "ai_subscription_audit",
+        "free_api_credit_checkin",
+        "account_security_notice_triage",
+        "validate_user_run_config"
+      ],
+      "requires": [],
+      "difficulty": 2,
+      "minutes": 30,
+      "path": "skills/ai_model_entitlement_check",
+      "sha256": "681ae9f2b5ebdb150ae00887845010555a175315e0cb124f7a1732c985090899"
     },
     {
       "name": "ai_subscription_audit",

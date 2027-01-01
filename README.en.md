@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Quick start](docs/getting-started.md) · [Quality report](docs/quality-report.md) · [License](LICENSE)
 
-An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->72<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
+An offline platform with <!-- BEGIN GENERATED SKILL COUNT -->73<!-- END GENERATED SKILL COUNT --> portable agent workflows for Chinese-speaking users. Each directory contains a Markdown workflow and a bilingual metadata card.
 
 ## What's new in 2.0
 
@@ -139,11 +139,12 @@ Discovery and package operations are local. Some individual workflows call exter
 | [Python Office Automation](skills/python_office_automation/SKILL.md) | Automate Excel, Word and PDF office work with small reviewed Python scripts, checked formulas and safe saves on shared files. |
 | [Resume and Interview](skills/resume_interview/SKILL.md) | Write an ATS friendly resume with result based bullets and prepare coding, system design, behavioral and salary interviews step by step. |
 
-### Development and AI tools (9)
+### Development and AI tools (10)
 
 | Skill | Description |
 |---|---|
 | [Account Security Notice Triage](skills/account_security_notice_triage/SKILL.md) | Triage an unknown app, login or authorization in an account security notice: identify what it is, cross-check recent signups, then give proportionate revoke and recovery steps. |
+| [AI Model Entitlement Check](skills/ai_model_entitlement_check/SKILL.md) | Verify region, plan channel, billing route, quota and verification gates before recommending or paying for an AI model, and state what a relay test can and cannot prove. |
 | [Find Skills](skills/find_skills/SKILL.md) | Discover and install agent skills for any task, by searching skills.sh and GitHub, verifying quality, and adapting the chosen skill to Muse. |
 | [Free API Credit Check-In](skills/free_api_credit_checkin/SKILL.md) | Register free daily check-in API credit sites, prove the credits actually spend in a supported client, and report balances with a spend-first order. |
 | [Loop Engineering](skills/loop_engineering/SKILL.md) | Design guardrailed agentic loops from five patterns, with stop conditions, caps and a separate evaluator, built on cron jobs and subagents. |

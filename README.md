@@ -2,7 +2,7 @@
 
 [![Validate skills](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml/badge.svg)](https://github.com/chen20004/agent-skills-cn/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [English](README.en.md)
 
-面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->72<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
+面向中文用户的离线技能平台，收录 <!-- BEGIN GENERATED SKILL COUNT -->73<!-- END GENERATED SKILL COUNT --> 个可移植的 Agent 工作流。可以从一句目标开始，也可以按分类浏览完整目录。
 
 ## 2.0 功能亮点
 
@@ -141,11 +141,12 @@ python3 tools/skillctl.py export video_script_hooks --format all --to ./exports
 | [用 Python 批量处理办公文件](skills/python_office_automation/SKILL.md) | 先在副本上清点表头、公式和行数，再用可审阅的小脚本处理 Excel、Word 或 PDF 并核对输出。 |
 | [按岗位改简历与模拟面试](skills/resume_interview/SKILL.md) | 从招聘要求反查经历证据，用成果改写简历要点，再练习技术题、行为题与薪资沟通。 |
 
-### 开发与 AI 工具 (9)
+### 开发与 AI 工具 (10)
 
 | 技能 | 说明 |
 |---|---|
 | [排查陌生登录和应用授权通知](skills/account_security_notice_triage/SKILL.md) | 对照通知时间、近期注册记录和授权范围判断风险，按严重程度列出撤销授权与恢复账号的操作。 |
+| [AI 模型权益核查](skills/ai_model_entitlement_check/SKILL.md) | 订阅或启用 AI 模型前先核地区、套餐渠道、计费路径、额度与验证门槛，分清能选到模型和真正有权益。 |
 | [查找、筛选与安装 Agent 技能](skills/find_skills/SKILL.md) | 先弄清任务和运行环境，再对比技能目录与公开项目，核验来源和质量后说明如何适配 Muse。 |
 | [核实免费 API 签到额度能否使用](skills/free_api_credit_checkin/SKILL.md) | 逐站核对模型权限和客户端支持，先验证能用的额度，再按到期顺序整理余额和使用优先级。 |
 | [给智能体循环设置停止条件](skills/loop_engineering/SKILL.md) | 按任务选择循环方式，在运行前限定次数与成本，分开生成和评估角色并保留检查记录。 |
